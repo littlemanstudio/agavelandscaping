@@ -12,6 +12,8 @@ import { SITE_URL } from "@/lib/constants";
 import { businessJsonLd } from "@/lib/schema";
 
 export const metadata: Metadata = {
+  // Spanish is the primary language in search (Allan, 2026-12-03): English pages stay live but out of Google.
+  robots: { index: false, follow: true },
   title: {
     absolute: "AGAVE Landscaping PR | Garden Design in Ponce, PR",
   },
@@ -19,7 +21,6 @@ export const metadata: Metadata = {
     "AGAVE Landscaping PR: 20+ years designing and building sustainable, tropical gardens in Ponce, PR. Free estimates via WhatsApp, no commitment.",
   alternates: {
     canonical: "/en",
-    languages: { "es-PR": SITE_URL, en: `${SITE_URL}/en` },
   },
   openGraph: {
     title: "AGAVE Landscaping PR | Garden Design in Ponce, Puerto Rico",

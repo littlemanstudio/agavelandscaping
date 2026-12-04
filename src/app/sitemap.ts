@@ -9,23 +9,19 @@ export default function sitemap(): MetadataRoute.Sitemap {
     { path: "/proyectos", priority: 0.8 },
     { path: "/cuidados", priority: 0.6 },
     { path: "/contacto", priority: 0.7 },
+    { path: "/paisajismo-en-ponce", priority: 0.9 },
   ];
 
   const entries: MetadataRoute.Sitemap = [];
 
   for (const { path, priority } of routes) {
     const esUrl = `${SITE_URL}${path}`;
-    const enUrl = `${SITE_URL}/en${path}`;
 
+    // Spanish only: English pages are noindex so Spanish is what appears in search.
     entries.push({
       url: esUrl,
       priority,
-      alternates: { languages: { "es-PR": esUrl, en: enUrl } },
-    });
-    entries.push({
-      url: enUrl,
-      priority,
-      alternates: { languages: { "es-PR": esUrl, en: enUrl } },
+      alternates: { languages: { es: esUrl, "es-PR": esUrl, "x-default": esUrl } },
     });
   }
 

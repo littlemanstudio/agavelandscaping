@@ -10,7 +10,14 @@ export function businessJsonLd(pageUrl: string) {
     telephone: PHONE_E164_DASHED,
     email: EMAIL,
     address: { "@type": "PostalAddress", ...ADDRESS },
-    areaServed: "Puerto Rico",
+    description:
+      "Diseño e instalación de jardines en Ponce, Puerto Rico, con más de 20 años de experiencia: jardines completos, xerojardines, grama artificial, upgrades, riego e iluminación.",
+    areaServed: [
+      { "@type": "City", name: "Ponce" },
+      { "@type": "State", name: "Puerto Rico" },
+    ],
+    knowsLanguage: ["es", "en"],
+    hasMap: "https://www.google.com/maps/search/?api=1&query=AGAVE+Landscaping+PR+Ponce",
     sameAs: [SOCIAL.facebook, SOCIAL.instagram],
   };
 }

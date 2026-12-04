@@ -9,12 +9,13 @@ import { EMAIL, PHONE_DISPLAY, PHONE_TEL, SITE_URL, SOCIAL, WHATSAPP_URL } from 
 import { businessJsonLd, breadcrumbJsonLd } from "@/lib/schema";
 
 export const metadata: Metadata = {
+  // Spanish is the primary language in search (Allan, 2026-12-03): English pages stay live but out of Google.
+  robots: { index: false, follow: true },
   title: "Contact Us",
   description:
     "Message us on WhatsApp or call (939) 639-2292 for a free landscaping estimate in Ponce, Puerto Rico. We'll come measure and present the design.",
   alternates: {
     canonical: "/en/contacto",
-    languages: { "es-PR": `${SITE_URL}/contacto`, en: `${SITE_URL}/en/contacto` },
   },
   openGraph: {
     title: "Contact | AGAVE Landscaping PR",

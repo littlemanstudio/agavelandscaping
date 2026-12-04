@@ -13,7 +13,7 @@ export const metadata: Metadata = {
     "Cómo pensamos el mantenimiento de tu jardín en AGAVE Landscaping PR: diseño de bajo mantenimiento, riego inteligente y estimados gratis en Ponce, PR. Escríbenos.",
   alternates: {
     canonical: "/cuidados",
-    languages: { "es-PR": `${SITE_URL}/cuidados`, en: `${SITE_URL}/en/cuidados` },
+    languages: { es: `${SITE_URL}/cuidados`, "es-PR": `${SITE_URL}/cuidados`, "x-default": `${SITE_URL}/cuidados` },
   },
   openGraph: {
     title: "Cuidados | AGAVE Landscaping PR",

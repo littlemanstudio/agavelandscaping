@@ -14,7 +14,7 @@ export const metadata: Metadata = {
     "Escríbenos por WhatsApp o llámanos al (939) 639-2292 para un estimado gratis de paisajismo en Ponce, Puerto Rico. Vamos, medimos y presentamos el diseño.",
   alternates: {
     canonical: "/contacto",
-    languages: { "es-PR": `${SITE_URL}/contacto`, en: `${SITE_URL}/en/contacto` },
+    languages: { es: `${SITE_URL}/contacto`, "es-PR": `${SITE_URL}/contacto`, "x-default": `${SITE_URL}/contacto` },
   },
   openGraph: {
     title: "Contacto | AGAVE Landscaping PR",

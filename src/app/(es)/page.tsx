@@ -19,7 +19,7 @@ export const metadata: Metadata = {
     "AGAVE Landscaping PR: más de 20 años diseñando y construyendo jardines sostenibles y tropicales en Ponce, PR. Estimados gratis por WhatsApp, sin compromiso.",
   alternates: {
     canonical: "/",
-    languages: { "es-PR": SITE_URL, en: `${SITE_URL}/en` },
+    languages: { es: SITE_URL, "es-PR": SITE_URL, "x-default": SITE_URL },
   },
   openGraph: {
     title: "AGAVE Landscaping PR | Diseño y Paisajismo en Ponce, Puerto Rico",
@@ -93,6 +93,24 @@ export default function HomePage() {
           <GhostLink href="/servicios">Ver Todos los Servicios</GhostLink>
         </div>
       </EditorialSplit>
+
+      <section className="py-[92px] max-md:py-16">
+        <div className="mx-auto max-w-[900px] px-8 text-center max-md:px-[22px]">
+          <Reveal direction="down">
+            <p className="mb-3.5 text-[13px] font-bold uppercase tracking-[0.28em] text-sage-deep">Desde Ponce, para todo Puerto Rico</p>
+            <h2 className="mb-6 font-display text-[clamp(34px,4.4vw,60px)] font-semibold uppercase leading-[1.04] text-ink">
+              Paisajismo en Ponce
+            </h2>
+            <p className="text-ink">
+              Nuestra base está en Ponce, en la costa sur, donde el sol pega fuerte y llueve menos. Por eso conocemos bien las
+              plantas, la roca y el riego que aguantan ese clima. Desde aquí salimos a trabajar en todo Puerto Rico.
+            </p>
+            <div className="mt-8">
+              <GhostLink href="/paisajismo-en-ponce">Ver paisajismo en Ponce</GhostLink>
+            </div>
+          </Reveal>
+        </div>
+      </section>
 
       <Testimonial />
       <InstagramGrid />

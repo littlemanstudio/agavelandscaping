@@ -75,7 +75,7 @@ export function Footer() {
         <div>
           <p className="mb-3.5 text-xs font-bold uppercase tracking-[0.28em]">{t.visit}</p>
           <p className="leading-[2]">
-            Ponce, Puerto Rico
+            <Link href="/paisajismo-en-ponce" className="hover:text-sage-deep">Ponce, Puerto Rico</Link>
             <br />
             <a href={`mailto:${EMAIL}`} className="hover:text-sage-deep">
               {EMAIL}

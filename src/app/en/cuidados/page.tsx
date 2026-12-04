@@ -8,12 +8,13 @@ import { SITE_URL } from "@/lib/constants";
 import { businessJsonLd, breadcrumbJsonLd } from "@/lib/schema";
 
 export const metadata: Metadata = {
+  // Spanish is the primary language in search (Allan, 2026-12-03): English pages stay live but out of Google.
+  robots: { index: false, follow: true },
   title: "Garden Care & Maintenance",
   description:
     "How we think about garden maintenance at AGAVE Landscaping PR: low-maintenance design, smart irrigation, and free estimates in Ponce, PR. Write to us.",
   alternates: {
     canonical: "/en/cuidados",
-    languages: { "es-PR": `${SITE_URL}/cuidados`, en: `${SITE_URL}/en/cuidados` },
   },
   openGraph: {
     title: "Care | AGAVE Landscaping PR",

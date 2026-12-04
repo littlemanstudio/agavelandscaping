@@ -15,7 +15,7 @@ export const metadata: Metadata = {
     "Conoce a AGAVE Landscaping PR: un estudio de diseño de jardines con más de 20 años de experiencia en Ponce, Puerto Rico. Diseñamos y construimos de inicio a fin.",
   alternates: {
     canonical: "/nosotros",
-    languages: { "es-PR": `${SITE_URL}/nosotros`, en: `${SITE_URL}/en/nosotros` },
+    languages: { es: `${SITE_URL}/nosotros`, "es-PR": `${SITE_URL}/nosotros`, "x-default": `${SITE_URL}/nosotros` },
   },
   openGraph: {
     title: "Nosotros | AGAVE Landscaping PR",

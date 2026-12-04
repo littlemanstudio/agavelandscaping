@@ -10,7 +10,7 @@ export const metadata: Metadata = {
     "Conoce los términos y condiciones de AGAVE Landscaping PR: servicios de diseño y paisajismo, estimados gratis y cobertura en toda Puerto Rico.",
   alternates: {
     canonical: "/terminos",
-    languages: { "es-PR": `${SITE_URL}/terminos`, en: `${SITE_URL}/en/terminos` },
+    languages: { es: `${SITE_URL}/terminos`, "es-PR": `${SITE_URL}/terminos`, "x-default": `${SITE_URL}/terminos` },
   },
   robots: { index: false, follow: true },
   openGraph: {

@@ -10,7 +10,7 @@ export const metadata: Metadata = {
     "Cómo AGAVE Landscaping PR recopila, usa y protege tu información al solicitar un estimado de diseño de jardines en toda Puerto Rico.",
   alternates: {
     canonical: "/privacidad",
-    languages: { "es-PR": `${SITE_URL}/privacidad`, en: `${SITE_URL}/en/privacidad` },
+    languages: { es: `${SITE_URL}/privacidad`, "es-PR": `${SITE_URL}/privacidad`, "x-default": `${SITE_URL}/privacidad` },
   },
   robots: { index: false, follow: true },
   openGraph: {

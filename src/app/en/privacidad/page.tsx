@@ -10,7 +10,6 @@ export const metadata: Metadata = {
     "How AGAVE Landscaping PR collects, uses, and protects your information when you request a garden design estimate anywhere in Puerto Rico.",
   alternates: {
     canonical: "/en/privacidad",
-    languages: { "es-PR": `${SITE_URL}/privacidad`, en: `${SITE_URL}/en/privacidad` },
   },
   robots: { index: false, follow: true },
   openGraph: {

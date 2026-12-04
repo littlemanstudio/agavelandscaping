@@ -15,7 +15,7 @@ export const metadata: Metadata = {
     "Galería de proyectos reales de AGAVE Landscaping PR en Ponce, Puerto Rico: patios, xerojardines, caminos e instalaciones residenciales y comerciales.",
   alternates: {
     canonical: "/proyectos",
-    languages: { "es-PR": `${SITE_URL}/proyectos`, en: `${SITE_URL}/en/proyectos` },
+    languages: { es: `${SITE_URL}/proyectos`, "es-PR": `${SITE_URL}/proyectos`, "x-default": `${SITE_URL}/proyectos` },
   },
   openGraph: {
     title: "Proyectos | AGAVE Landscaping PR",

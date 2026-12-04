@@ -10,12 +10,13 @@ import { SITE_URL, SOCIAL } from "@/lib/constants";
 import { businessJsonLd, breadcrumbJsonLd } from "@/lib/schema";
 
 export const metadata: Metadata = {
+  // Spanish is the primary language in search (Allan, 2026-12-03): English pages stay live but out of Google.
+  robots: { index: false, follow: true },
   title: "Projects",
   description:
     "Gallery of real AGAVE Landscaping PR projects in Ponce, Puerto Rico: patios, xeriscapes, pathways, and residential and commercial installations.",
   alternates: {
     canonical: "/en/proyectos",
-    languages: { "es-PR": `${SITE_URL}/proyectos`, en: `${SITE_URL}/en/proyectos` },
   },
   openGraph: {
     title: "Projects | AGAVE Landscaping PR",

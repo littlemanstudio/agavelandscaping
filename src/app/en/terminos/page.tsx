@@ -10,7 +10,6 @@ export const metadata: Metadata = {
     "AGAVE Landscaping PR's terms and conditions: garden design and landscaping services, free estimates, and coverage across Puerto Rico.",
   alternates: {
     canonical: "/en/terminos",
-    languages: { "es-PR": `${SITE_URL}/terminos`, en: `${SITE_URL}/en/terminos` },
   },
   robots: { index: false, follow: true },
   openGraph: {

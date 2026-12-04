@@ -13,7 +13,7 @@ export const metadata: Metadata = {
     "Seis servicios de diseño y paisajismo en Ponce, PR: jardín, grama artificial, upgrade, mantenimiento especializado, riego e iluminación. Estimado gratis.",
   alternates: {
     canonical: "/servicios",
-    languages: { "es-PR": `${SITE_URL}/servicios`, en: `${SITE_URL}/en/servicios` },
+    languages: { es: `${SITE_URL}/servicios`, "es-PR": `${SITE_URL}/servicios`, "x-default": `${SITE_URL}/servicios` },
   },
   openGraph: {
     title: "Servicios | AGAVE Landscaping PR",
