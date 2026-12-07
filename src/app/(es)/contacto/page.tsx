@@ -118,7 +118,7 @@ export default function ContactoPage() {
         eyebrow="Qué Esperar"
         title="Del mensaje a la visita, así de simple."
         items={[
-          { title: "Te Respondemos Rápido.", body: "Por WhatsApp o teléfono, normalmente en un par de horas." },
+          { title: "Respuesta en Pocas Horas.", body: "Atendemos los mensajes de WhatsApp y las llamadas, por lo general en un plazo de pocas horas." },
           { title: "Visita y Diseño en Sitio.", body: "Medimos el área real y te presentamos el diseño antes de mover una piedra." },
           { title: "Sin Presión de Venta.", body: "Te tomas tu tiempo, sin compromiso de continuar.", fullWidth: true },
         ]}

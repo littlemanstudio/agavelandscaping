@@ -14,7 +14,7 @@ const URL = `${SITE_URL}/paisajismo-en-ponce`;
 export const metadata: Metadata = {
   title: { absolute: "Paisajismo en Ponce, PR | Diseño de Jardines | AGAVE Landscaping PR" },
   description:
-    "Diseño e instalación de jardines en Ponce: xerojardines, grama artificial, riego e iluminación pensados para el sol del sur. Más de 20 años. Estimado gratis por WhatsApp.",
+    "Diseño e instalación de jardines en Ponce: xerojardines, grama artificial, riego e iluminación pensados para el sol del sur. Más de 20 años de experiencia. Estimado gratis por WhatsApp.",
   alternates: {
     canonical: "/paisajismo-en-ponce",
     languages: { es: URL, "es-PR": URL, "x-default": URL },
@@ -33,7 +33,7 @@ export const metadata: Metadata = {
 const faq = [
   { q: "¿Trabajan solo en Ponce?", a: "Nuestra base está en Ponce, pero servimos todo Puerto Rico." },
   { q: "¿Cuánto cuesta un jardín en Ponce?", a: "Depende del tamaño del área y de lo que quieras hacer. El estimado es gratis y sin compromiso: escríbenos por WhatsApp con fotos de tu patio." },
-  { q: "¿Cuántos años tienen haciendo jardines?", a: "Más de 20 años diseñando y construyendo jardines." },
+  { q: "¿Cuántos años tienen haciendo jardines?", a: "AGAVE lleva más de 20 años diseñando y construyendo jardines en Puerto Rico." },
   { q: "¿Qué plantas aguantan el sol de Ponce?", a: "En el sur trabajamos mucho con agave, cactus y otras plantas que resisten la sequía, combinadas con roca y grava. En la visita vemos el sol y el suelo de tu patio y te recomendamos las que mejor le van." },
 ];
 

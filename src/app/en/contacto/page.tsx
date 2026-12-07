@@ -119,7 +119,7 @@ export default function ContactoPageEn() {
         eyebrow="What to Expect"
         title="From message to visit, that simple."
         items={[
-          { title: "We Respond Fast.", body: "Via WhatsApp or phone, usually within a couple of hours." },
+          { title: "Replies Within Hours.", body: "We answer WhatsApp messages and calls, usually within a few hours." },
           { title: "On-Site Visit and Design.", body: "We measure the real area and show you the design before moving a stone." },
           { title: "No Sales Pressure.", body: "Take your time, no obligation to move forward.", fullWidth: true },
         ]}
