@@ -72,7 +72,7 @@ export default function PoncePage() {
           Jardines para el sol del sur
         </h2>
         <p className="text-ink">
-          Ponce queda en la costa sur, donde llueve menos y el sol pega fuerte casi todo el año. Por eso trabajamos mucho con
+          Ponce está en la costa sur, donde llueve menos y el sol es fuerte casi todo el año. Por eso trabajamos mucho con
           plantas que aguantan la sequía, como el agave y el cactus, junto con roca, grava y grama artificial que se mantiene
           verde sin regarla. Si prefieres grama natural o plantas que piden más agua, el riego por zonas les da lo que
           necesitan sin desperdiciarla.
@@ -139,7 +139,7 @@ export default function PoncePage() {
 
       <CtaBand
         heading="¿Tienes un patio en Ponce? Cuéntanos cómo lo quieres."
-        body="Escríbenos por WhatsApp con fotos. Vamos, medimos y te presentamos el diseño antes de mover una piedra."
+        body="Escríbenos por WhatsApp con fotos del patio y coordinamos la visita."
       />
     </main>
   );

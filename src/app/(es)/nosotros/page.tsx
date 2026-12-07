@@ -51,27 +51,23 @@ export default function NosotrosPage() {
 
       <SplitSection rounded image="/img/photos/founder-portrait.jpg" imageAlt="Fundador de AGAVE Landscaping PR en un patio recién instalado con agaves y suculentas">
         <p className="text-[clamp(21px,2.2vw,27px)] leading-[1.45] text-ink">
-          En AGAVE Landscaping PR transformamos espacios a través de un
-          proceso integral de diseño y construcción del paisaje.
+          AGAVE Landscaping PR diseña y construye jardines en Ponce y en todo
+          Puerto Rico.
         </p>
         <hr className="my-6 w-[75px] border-t-2 border-sage" />
         <p className="text-grey">
-          Cada proyecto comienza con una visión clara del espacio, su entorno
-          y las necesidades del cliente. A partir de ahí desarrollamos el
-          concepto del jardín, seleccionamos cuidadosamente las plantas,
-          materiales y elementos que darán forma al diseño, y llevamos cada
-          detalle a la obra.
+          Cada proyecto empieza en el sitio: miramos el espacio, la casa y lo
+          que el cliente necesita. Con eso se desarrolla el concepto del
+          jardín, se escogen las plantas y los materiales, y se lleva el
+          diseño a la obra.
         </p>
         <p className="mt-4 text-grey">
-          Nos encargamos de todo el proceso: diseño conceptual, selección y
-          distribución de plantas, preparación del terreno, instalación y
-          ejecución final.
+          Nos encargamos de todo el proceso: diseño, selección y distribución
+          de las plantas, preparación del terreno e instalación.
         </p>
         <p className="mt-4 text-grey">
-          Nuestro enfoque combina estética, funcionalidad y conocimiento de
-          las plantas para crear paisajes que se integren naturalmente a la
-          arquitectura, al clima de Puerto Rico y al carácter de cada
-          espacio.
+          Las plantas y los materiales se escogen para el clima de Puerto Rico
+          y para la arquitectura de cada casa.
         </p>
         <div className="mt-7">
           <GhostLink href="/servicios">Nuestros Servicios</GhostLink>
@@ -109,8 +105,8 @@ export default function NosotrosPage() {
       <Testimonial />
 
       <CtaBand
-        heading="Cuéntanos cómo quieres tu jardín. Nos encantaría escucharte."
-        body="Escríbenos por WhatsApp con fotos de tu patio, servimos todo Puerto Rico. Vamos, medimos y te presentamos el diseño antes de mover una piedra."
+        heading="Cuéntanos cómo quieres tu jardín."
+        body="Escríbenos por WhatsApp con fotos de tu patio y coordinamos la visita."
       />
     </main>
   );

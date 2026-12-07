@@ -52,25 +52,22 @@ export default function NosotrosPageEn() {
 
       <SplitSection rounded image="/img/photos/founder-portrait.jpg" imageAlt="AGAVE Landscaping PR founder in a freshly installed patio with agaves and succulents">
         <p className="text-[clamp(21px,2.2vw,27px)] leading-[1.45] text-ink">
-          At AGAVE Landscaping PR, we transform spaces through a complete
-          landscape design and construction process.
+          AGAVE Landscaping PR designs and builds gardens in Ponce and across
+          Puerto Rico.
         </p>
         <hr className="my-6 w-[75px] border-t-2 border-sage" />
         <p className="text-grey">
-          Every project starts with a clear picture of the space, its
-          surroundings, and the client&apos;s needs. From there, we develop
-          the garden concept, carefully select the plants, materials, and
-          elements that will shape the design, and carry every detail
-          through to the build.
+          Every project starts on site: we look at the space, the house and
+          what the client needs. From that we develop the garden concept,
+          choose the plants and materials, and take the design to the build.
         </p>
         <p className="mt-4 text-grey">
-          We handle the entire process: conceptual design, plant selection
-          and layout, site preparation, installation, and final execution.
+          We handle the whole process: design, plant selection and layout,
+          site preparation and installation.
         </p>
         <p className="mt-4 text-grey">
-          Our approach combines aesthetics, function, and plant knowledge to
-          create landscapes that fit naturally into the architecture,
-          Puerto Rico&apos;s climate, and the character of each space.
+          Plants and materials are chosen for Puerto Rico&apos;s climate and for
+          the architecture of each house.
         </p>
         <div className="mt-7">
           <GhostLink href="/en/servicios">Our Services</GhostLink>
@@ -108,8 +105,8 @@ export default function NosotrosPageEn() {
       <Testimonial locale="en" />
 
       <CtaBand
-        heading="Tell us how you want your garden. We'd love to hear from you."
-        body="Message us on WhatsApp with photos of your yard, we serve all of Puerto Rico. We'll come measure and show you the design before moving a single stone."
+        heading="Tell us how you want your garden."
+        body="Message us on WhatsApp with photos of your yard and we will set up the visit."
         locale="en"
       />
     </main>

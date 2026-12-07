@@ -28,7 +28,7 @@ export const metadata: Metadata = {
 const services = [
   {
     title: "Jardín",
-    body: "Este es el que hacemos más. Te visitamos, medimos el terreno y diseñamos un jardín completo pensado para tu sol, tu suelo y cómo usas el espacio, no repetimos el mismo plano en cada casa. Roca volcánica, grava, grama y las plantas que aguantan el clima de Puerto Rico, todo instalado por el mismo equipo que lo diseñó.",
+    body: "Este es el que hacemos más. Te visitamos, medimos el terreno y diseñamos un jardín completo pensado para tu sol, tu suelo y cómo usas el espacio, cada casa recibe su propio plano. Roca volcánica, grava, grama y las plantas que aguantan el clima de Puerto Rico, todo instalado por el mismo equipo que lo diseñó.",
   },
   {
     title: "Grama Artificial",
@@ -40,7 +40,7 @@ const services = [
   },
   {
     title: "Mantenimiento Especializado de Jardín",
-    body: "Un jardín bien diseñado también necesita quien lo cuide. Nos encargamos de podar, fertilizar y revisar el riego y la iluminación con la frecuencia que tu jardín realmente necesita, no con un contrato genérico. La meta es que se vea como el día que lo entregamos.",
+    body: "Un jardín bien diseñado también necesita quien lo cuide. Nos encargamos de podar, fertilizar y revisar el riego y la iluminación con la frecuencia que tu jardín necesita. La meta es que se vea como el día que lo entregamos.",
   },
   {
     title: "Sistema de Riego",
@@ -48,7 +48,7 @@ const services = [
   },
   {
     title: "Sistema de Iluminación Solar/Eléctrico",
-    body: "Un jardín bonito de día y apagado de noche solo se disfruta la mitad del tiempo. Instalamos luces solares o eléctricas colocadas para resaltar tus plantas y caminos, no para iluminar como estacionamiento. De paso, un patio bien iluminado se ve cuidado y disuade a quien no debería estar ahí.",
+    body: "Un jardín bonito de día y apagado de noche solo se disfruta la mitad del tiempo. Instalamos luces solares o eléctricas colocadas para resaltar tus plantas y caminos. De paso, un patio bien iluminado se ve cuidado y disuade a quien no debería estar ahí.",
   },
 ];
 
@@ -78,14 +78,12 @@ export default function ServiciosPage() {
           De Boceto a Instalación
         </p>
         <h2 className="mb-11 font-display text-[clamp(40px,5.2vw,72px)] font-semibold uppercase leading-[1.04] text-ink">
-          No Es Un Esquema.
+          Seis servicios,
           <br />
-          Es Arte.
+          un solo equipo.
         </h2>
         <p className="mb-8 text-ink">
-          Cada servicio se contrata por separado o combinado. No trabajamos
-          con plantillas: cada estimado empieza con una visita, no con un
-          catálogo. Toca un servicio para ver de qué se trata.
+          Cada servicio se contrata por separado o combinado. Cada estimado empieza con una visita. Toca un servicio para ver de qué se trata.
         </p>
         <ServiceAccordion items={services} />
         <div className="mt-9">
@@ -94,8 +92,8 @@ export default function ServiciosPage() {
       </EditorialSplit>
 
       <CtaBand
-        heading="Cuéntanos cómo quieres tu jardín. Nos encantaría escucharte."
-        body="Escríbenos por WhatsApp con fotos de tu patio, servimos todo Puerto Rico. Vamos, medimos y te presentamos el diseño antes de mover una piedra."
+        heading="¿Cuál servicio necesita tu jardín?"
+        body="Escríbenos por WhatsApp con fotos de tu patio y te decimos por dónde empezar."
       />
     </main>
   );

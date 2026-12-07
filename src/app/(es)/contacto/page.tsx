@@ -56,13 +56,12 @@ export default function ContactoPage() {
         <div className="mx-auto grid max-w-[1320px] gap-12 px-8 max-md:px-[22px] lg:grid-cols-2">
           <Reveal direction="left"><TextCard>
             <p className="text-[clamp(21px,2.2vw,27px)] leading-[1.45] text-ink">
-              Cuéntanos cómo quieres tu jardín. Nos encantaría escucharte.
+              Cuéntanos cómo quieres tu jardín.
             </p>
             <hr className="my-6 w-[75px] border-t-2 border-sage" />
             <p className="text-grey">
-              Escríbenos por WhatsApp con fotos de tu patio, servimos todo
-              Puerto Rico. Vamos, medimos y te presentamos el diseño antes de
-              mover una piedra.
+              Escríbenos por WhatsApp con fotos de tu patio. Servimos todo Puerto
+              Rico y coordinamos una visita.
             </p>
             <div className="mt-8 flex flex-wrap gap-4">
               <GhostLink href={WHATSAPP_URL} target="_blank" rel="noopener noreferrer">

@@ -82,15 +82,12 @@ export default function HomePage() {
           Nuestros Servicios
         </p>
         <h2 className="mb-11 font-display text-[clamp(40px,5.2vw,72px)] font-semibold uppercase leading-[1.04] text-ink">
-          No Es Un Esquema.
+          Jardines diseñados
           <br />
-          Es Arte.
+          para tu casa.
         </h2>
         <p className="text-ink">
-          Diseñamos jardines completos, no solo cortamos grama. Renovamos los
-          que ya tienes e instalamos grama artificial, riego e iluminación.
-          Medimos, diseñamos y te mostramos el resultado antes de tocar una
-          piedra.
+          Diseñamos jardines completos. Renovamos los que ya tienes e instalamos grama artificial, riego e iluminación. Medimos el espacio y te mostramos el diseño antes de empezar la obra.
         </p>
         <div className="mt-8">
           <GhostLink href="/servicios">Ver Todos los Servicios</GhostLink>
@@ -106,7 +103,7 @@ export default function HomePage() {
               Paisajismo en Ponce
             </h2>
             <p className="text-ink">
-              Nuestra base está en Ponce, en la costa sur, donde el sol pega fuerte y llueve menos. Por eso conocemos bien las
+              Nuestra base está en Ponce, en la costa sur, donde el sol es fuerte y llueve menos. Por eso conocemos bien las
               plantas, la roca y el riego que aguantan ese clima. Desde aquí salimos a trabajar en todo Puerto Rico.
             </p>
             <div className="mt-8">
@@ -122,8 +119,8 @@ export default function HomePage() {
 
       <div id="contacto">
         <CtaBand
-          heading="Cuéntanos cómo quieres tu jardín. Nos encantaría escucharte."
-          body="Escríbenos por WhatsApp con fotos de tu patio, servimos todo Puerto Rico. Vamos, medimos y te presentamos el diseño antes de mover una piedra."
+          heading="Cuéntanos cómo quieres tu jardín."
+          body="Escríbenos por WhatsApp con fotos de tu patio. Servimos todo Puerto Rico."
         />
       </div>
     </main>

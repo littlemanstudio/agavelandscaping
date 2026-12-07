@@ -29,7 +29,7 @@ export const metadata: Metadata = {
 const services = [
   {
     title: "Garden Design",
-    body: "This is what we do most. We visit, measure the site, and design a complete garden built around your sun, your soil, and how you use the space, we don't repeat the same layout on every property. Volcanic rock, gravel, turf, and the plants that hold up to Puerto Rico's climate, all installed by the same team that designed it.",
+    body: "This is what we do most. We visit, measure the site, and design a complete garden built around your sun, your soil, and how you use the space. Every property gets its own layout. Volcanic rock, gravel, turf, and the plants that hold up to Puerto Rico's climate, all installed by the same team that designed it.",
   },
   {
     title: "Artificial Turf",
@@ -41,7 +41,7 @@ const services = [
   },
   {
     title: "Specialized Garden Maintenance",
-    body: "A well-designed garden also needs someone to look after it. We handle pruning, fertilizing, and checking irrigation and lighting on the schedule your garden actually needs, not a generic contract. The goal is for it to look like the day we handed it over.",
+    body: "A well-designed garden also needs someone to look after it. We handle pruning, fertilizing, and checking irrigation and lighting on the schedule your garden needs. The goal is for it to look like the day we handed it over.",
   },
   {
     title: "Irrigation System",
@@ -49,7 +49,7 @@ const services = [
   },
   {
     title: "Solar/Electric Lighting System",
-    body: "A garden that's beautiful by day and dark at night is only enjoyed half the time. We install solar or electric lights placed to highlight your plants and paths, not to light things up like a parking lot. As a bonus, a well-lit patio looks cared for and discourages anyone who shouldn't be there.",
+    body: "A garden that's beautiful by day and dark at night is only enjoyed half the time. We install solar or electric lights placed to highlight your plants and paths. As a bonus, a well-lit patio looks cared for and discourages anyone who shouldn't be there.",
   },
 ];
 
@@ -79,14 +79,12 @@ export default function ServiciosPageEn() {
           From Sketch to Installation
         </p>
         <h2 className="mb-11 font-display text-[clamp(40px,5.2vw,72px)] font-semibold uppercase leading-[1.04] text-ink">
-          It&apos;s Not A Template.
+          Six Services,
           <br />
-          It&apos;s Art.
+          One Crew.
         </h2>
         <p className="mb-8 text-ink">
-          Every service is contracted separately or combined. We don&apos;t
-          work off templates: every estimate starts with a visit, not a
-          catalog. Tap a service to see what it&apos;s about.
+          Every service can be booked separately or combined. Every estimate starts with a visit. Tap a service to see what it covers.
         </p>
         <ServiceAccordion items={services} />
         <div className="mt-9">
@@ -95,8 +93,8 @@ export default function ServiciosPageEn() {
       </EditorialSplit>
 
       <CtaBand
-        heading="Tell us how you want your garden. We'd love to hear from you."
-        body="Message us on WhatsApp with photos of your yard, we serve all of Puerto Rico. We'll come measure and show you the design before moving a single stone."
+        heading="Which service does your garden need?"
+        body="Message us on WhatsApp with photos of your yard and we will tell you where to start."
         locale="en"
       />
     </main>

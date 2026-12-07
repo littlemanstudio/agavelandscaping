@@ -83,15 +83,12 @@ export default function HomePageEn() {
           Our Services
         </p>
         <h2 className="mb-11 font-display text-[clamp(40px,5.2vw,72px)] font-semibold uppercase leading-[1.04] text-ink">
-          It&apos;s Not A Template.
+          Gardens Designed
           <br />
-          It&apos;s Art.
+          For Your Home.
         </h2>
         <p className="text-ink">
-          We design complete gardens, we don&apos;t just cut grass. We renovate
-          the ones you already have, and install artificial turf, irrigation,
-          and lighting. We measure, we design, and we show you the result
-          before touching a single stone.
+          We design complete gardens. We renovate the ones you already have and install artificial turf, irrigation and lighting. We measure the space and show you the design before the work begins.
         </p>
         <div className="mt-8">
           <GhostLink href="/en/servicios">See All Services</GhostLink>
@@ -103,8 +100,8 @@ export default function HomePageEn() {
 
       <div id="contacto">
         <CtaBand
-          heading="Tell us how you want your garden. We'd love to hear from you."
-          body="Message us on WhatsApp with photos of your yard, we serve all of Puerto Rico. We'll come measure and show you the design before moving a single stone."
+          heading="Tell us how you want your garden."
+          body="Message us on WhatsApp with photos of your yard. We serve all of Puerto Rico."
           locale="en"
         />
       </div>
