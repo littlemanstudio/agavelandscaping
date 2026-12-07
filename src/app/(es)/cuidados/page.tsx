@@ -47,15 +47,15 @@ export default function CuidadosPage() {
       <PageHero
         eyebrow="Cuidados"
         title="Cuidado y Mantenimiento"
-        subtitle="Así pensamos el mantenimiento antes de diseñar tu jardín."
+        subtitle="El mantenimiento se decide desde el diseño."
       />
 
       <SkimmerGrid
         eyebrow="Lo Esencial"
         title="Cuatro cosas que más importan."
         items={[
-          { title: "Diseñamos y Construimos.", body: "Seis servicios, del diseño a la instalación." },
-          { title: "Estimado por WhatsApp.", body: "Fotos de tu patio, respuesta rápida, sin compromiso." },
+          { title: "Diseñamos y Construimos.", body: "El mismo equipo hace las dos cosas." },
+          { title: "Estimado por WhatsApp.", body: "Con fotos del patio empezamos a orientarte." },
           { title: "Bajo Mantenimiento por Diseño.", body: "Grama, agaves y suculentas resistentes al calor y la sequía." },
           { title: "Riego a tu Medida.", body: "Ajustado al jardín real, para que no gastes agua de más." },
         ]}
@@ -63,13 +63,11 @@ export default function CuidadosPage() {
 
       <SplitSection image="/img/photos/crew-agave-closeup-poster.jpg" video="/videos/crew-agave-closeup.mp4" imageAlt="Agave y sansevieria en un cantero de roca clara">
         <p className="text-[clamp(21px,2.2vw,27px)] leading-[1.45] text-ink">
-          El mejor mantenimiento empieza en el diseño, no después.
+          Un jardín bien planificado pide menos trabajo.
         </p>
         <hr className="my-6 w-[75px] border-t-2 border-sage" />
         <p className="text-grey">
-          Cada jardín está pensado para el clima de Puerto Rico desde el
-          primer boceto: materiales y plantas que necesitan menos agua, menos
-          poda y menos reemplazo. Ofrecemos visitas de mantenimiento mensuales
+          Escogemos materiales y plantas que piden poca agua, poca poda y pocos reemplazos en el clima de Puerto Rico. Ofrecemos visitas de mantenimiento mensuales
           o trimestrales, sin contratos forzosos.
         </p>
         <div className="mt-7">
@@ -79,7 +77,7 @@ export default function CuidadosPage() {
 
       <CtaBand
         heading="¿Tienes preguntas sobre el mantenimiento de tu jardín?"
-        body="Escríbenos por WhatsApp y te contamos qué necesita tu patio, sin compromiso."
+        body="Pregúntanos por WhatsApp qué cuidado necesita lo que tienes sembrado."
       />
     </main>
   );

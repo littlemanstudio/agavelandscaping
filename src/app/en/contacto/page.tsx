@@ -61,8 +61,7 @@ export default function ContactoPageEn() {
             </p>
             <hr className="my-6 w-[75px] border-t-2 border-sage" />
             <p className="text-grey">
-              Message us on WhatsApp with photos of your yard. We serve all of
-              Puerto Rico and will set up a visit.
+              Send photos of your yard on WhatsApp. We work all over Puerto Rico.
             </p>
             <div className="mt-8 flex flex-wrap gap-4">
               <GhostLink href={WHATSAPP_URL} target="_blank" rel="noopener noreferrer">
@@ -90,7 +89,7 @@ export default function ContactoPageEn() {
               Ponce, Puerto Rico
             </h2>
             <p className="text-grey">
-              We serve all of Puerto Rico.
+              We work across the island.
               <br />
               <a href={`mailto:${EMAIL}`} className="hover:text-sage-deep">
                 {EMAIL}
@@ -117,11 +116,11 @@ export default function ContactoPageEn() {
 
       <SkimmerGrid
         eyebrow="What to Expect"
-        title="From message to visit, that simple."
+        title="After you write to us."
         items={[
           { title: "Replies Within Hours.", body: "We answer WhatsApp messages and calls, usually within a few hours." },
-          { title: "On-Site Visit and Design.", body: "We measure the real area and show you the design before moving a stone." },
-          { title: "No Sales Pressure.", body: "Take your time, no obligation to move forward.", fullWidth: true },
+          { title: "On-Site Visit and Design.", body: "We measure the real area and show you the design before the work begins." },
+          { title: "You decide.", body: "Seeing the design and estimate does not commit you to hiring us.", fullWidth: true },
         ]}
       />
     </main>

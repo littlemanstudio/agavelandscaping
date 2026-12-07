@@ -48,15 +48,15 @@ export default function CuidadosPageEn() {
       <PageHero
         eyebrow="Care"
         title="Care & Maintenance"
-        subtitle="This is how we think about maintenance before we even design your garden."
+        subtitle="Maintenance is decided at the design stage."
       />
 
       <SkimmerGrid
         eyebrow="The Essentials"
         title="Four things that matter most."
         items={[
-          { title: "We Design and Build.", body: "Six services, from design to installation." },
-          { title: "Estimate via WhatsApp.", body: "Photos of your yard, fast response, no commitment." },
+          { title: "We Design and Build.", body: "The same crew does both." },
+          { title: "Estimate via WhatsApp.", body: "Photos of the yard are enough to start." },
           { title: "Low Maintenance by Design.", body: "Turf, agaves, and succulents built to handle heat and drought." },
           { title: "Irrigation Sized to Your Garden.", body: "Tuned to the real garden, so you're not wasting water." },
         ]}
@@ -64,13 +64,11 @@ export default function CuidadosPageEn() {
 
       <SplitSection image="/img/photos/crew-agave-closeup-poster.jpg" video="/videos/crew-agave-closeup.mp4" imageAlt="Agave and snake plant in a light rock bed">
         <p className="text-[clamp(21px,2.2vw,27px)] leading-[1.45] text-ink">
-          The best maintenance starts in the design, not after.
+          A well planned garden asks for less work.
         </p>
         <hr className="my-6 w-[75px] border-t-2 border-sage" />
         <p className="text-grey">
-          Every garden is planned for Puerto Rico's climate from the first
-          sketch: materials and plants that need less water, less pruning,
-          and less replacing. We offer monthly or quarterly maintenance
+          We choose materials and plants that need little water, pruning or replacing in Puerto Rico's climate. We offer monthly or quarterly maintenance
           visits, no forced contracts.
         </p>
         <div className="mt-7">
@@ -80,7 +78,7 @@ export default function CuidadosPageEn() {
 
       <CtaBand
         heading="Have questions about maintaining your garden?"
-        body="Message us on WhatsApp and we'll tell you what your yard needs, no commitment."
+        body="Ask us on WhatsApp what care your current plants need."
         locale="en"
       />
     </main>

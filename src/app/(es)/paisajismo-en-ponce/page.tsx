@@ -14,7 +14,7 @@ const URL = `${SITE_URL}/paisajismo-en-ponce`;
 export const metadata: Metadata = {
   title: { absolute: "Paisajismo en Ponce, PR | Diseño de Jardines | AGAVE Landscaping PR" },
   description:
-    "Diseño e instalación de jardines en Ponce: xerojardines, grama artificial, riego e iluminación pensados para el sol del sur. Más de 20 años de experiencia. Estimado gratis por WhatsApp.",
+    "Jardines en Ponce: xerojardines, grama artificial, riego e iluminación para el sol del sur. Más de 20 años de experiencia. Estimado gratis.",
   alternates: {
     canonical: "/paisajismo-en-ponce",
     languages: { es: URL, "es-PR": URL, "x-default": URL },
@@ -31,10 +31,10 @@ export const metadata: Metadata = {
 };
 
 const faq = [
-  { q: "¿Trabajan solo en Ponce?", a: "Nuestra base está en Ponce, pero servimos todo Puerto Rico." },
-  { q: "¿Cuánto cuesta un jardín en Ponce?", a: "Depende del tamaño del área y de lo que quieras hacer. El estimado es gratis y sin compromiso: escríbenos por WhatsApp con fotos de tu patio." },
+  { q: "¿Trabajan solo en Ponce?", a: "No. Salimos desde Ponce a cualquier pueblo de la isla." },
+  { q: "¿Cuánto cuesta un jardín en Ponce?", a: "Depende del tamaño del área y de lo que quieras hacer. Para darte un número visitamos el patio, y el estimado no se cobra." },
   { q: "¿Cuántos años tienen haciendo jardines?", a: "AGAVE lleva más de 20 años diseñando y construyendo jardines en Puerto Rico." },
-  { q: "¿Qué plantas aguantan el sol de Ponce?", a: "En el sur trabajamos mucho con agave, cactus y otras plantas que resisten la sequía, combinadas con roca y grava. En la visita vemos el sol y el suelo de tu patio y te recomendamos las que mejor le van." },
+  { q: "¿Qué plantas resisten el sol de Ponce?", a: "En el sur trabajamos mucho con agave, cactus y otras plantas que resisten la sequía, combinadas con roca y grava. En la visita vemos el sol y el suelo de tu patio y te recomendamos las que mejor le van." },
 ];
 
 const servicios = ["Jardín completo", "Grama artificial", "Upgrade de jardín", "Sistema de riego por zonas", "Iluminación solar o eléctrica"];
@@ -73,7 +73,7 @@ export default function PoncePage() {
         </h2>
         <p className="text-ink">
           Ponce está en la costa sur, donde llueve menos y el sol es fuerte casi todo el año. Por eso trabajamos mucho con
-          plantas que aguantan la sequía, como el agave y el cactus, junto con roca, grava y grama artificial que se mantiene
+          plantas que resisten la sequía, como el agave y el cactus, junto con roca, grava y grama artificial que se mantiene
           verde sin regarla. Si prefieres grama natural o plantas que piden más agua, el riego por zonas les da lo que
           necesitan sin desperdiciarla.
         </p>
@@ -93,7 +93,7 @@ export default function PoncePage() {
             <ol className="list-decimal space-y-2 pl-6 text-[18px]">
               <li>Nos escribes por WhatsApp con fotos de tu patio.</li>
               <li>Vamos, medimos y vemos el sol y el suelo.</li>
-              <li>Te mostramos el diseño antes de mover una piedra.</li>
+              <li>Ves el diseño antes de que comience la obra.</li>
               <li>El mismo equipo que lo diseñó lo instala.</li>
             </ol>
           </TextCard></Reveal>
@@ -139,7 +139,7 @@ export default function PoncePage() {
 
       <CtaBand
         heading="¿Tienes un patio en Ponce? Cuéntanos cómo lo quieres."
-        body="Escríbenos por WhatsApp con fotos del patio y coordinamos la visita."
+        body="Mándanos fotos por WhatsApp y acordamos un día para verlo."
       />
     </main>
   );

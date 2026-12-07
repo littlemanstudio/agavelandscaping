@@ -7,7 +7,7 @@ import { businessJsonLd, breadcrumbJsonLd } from "@/lib/schema";
 export const metadata: Metadata = {
   title: "Política de Privacidad y Protección de Datos",
   description:
-    "Cómo AGAVE Landscaping PR recopila, usa y protege tu información al solicitar un estimado de diseño de jardines en toda Puerto Rico.",
+    "Cómo AGAVE Landscaping PR recopila, usa y protege tu información al solicitar un estimado de diseño de jardines en todo Puerto Rico.",
   alternates: {
     canonical: "/privacidad",
     languages: { es: `${SITE_URL}/privacidad`, "es-PR": `${SITE_URL}/privacidad`, "x-default": `${SITE_URL}/privacidad` },
@@ -83,8 +83,7 @@ export default function PrivacidadPage() {
 
         <h2>Tus derechos</h2>
         <p>
-          Puedes pedirnos en cualquier momento que corrijamos o eliminemos tu
-          información de contacto, escríbenos y lo hacemos.
+          Puedes pedirnos en cualquier momento que corrijamos o eliminemos tu información de contacto.
         </p>
 
         <h2>Contacto</h2>

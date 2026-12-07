@@ -40,7 +40,7 @@ const gallery: MasonryItem[] = [
   { src: "/img/photos/macro-agave-snake-plant.jpg", alt: "Agave y sansevieria en un cantero de roca clara", caption: "Cantero de Agave" },
   { src: "/img/photos/tropical-garden-palms-1.jpg", alt: "Jardín tropical con palmas, oreja de elefante amarilla y piedra de río", caption: "Rincón Tropical" },
   { src: "/img/photos/agave-barrel-cactus-bowl.jpg", alt: "Agave y cactus barril dorado en recipiente de concreto", caption: "Composición en Concreto" },
-  { src: "/img/photos/tan-gravel-garden-path.jpg", alt: "Camino de grava tan entre oreja de elefante amarilla y enebros", caption: "Sendero en Grava" },
+  { src: "/img/photos/tan-gravel-garden-path.jpg", alt: "Camino de grava color canela entre oreja de elefante amarilla y enebros", caption: "Sendero en Grava" },
 ];
 
 export default function ProyectosPage() {
@@ -64,16 +64,15 @@ export default function ProyectosPage() {
 
       <PageHero
         eyebrow="Proyectos"
-        title="Trabajo Real"
-        subtitle="Una selección de jardines que diseñamos y construimos en Puerto Rico."
+        title="Proyectos"
+        subtitle="Jardines que diseñamos y construimos en Puerto Rico."
       />
 
       <section className="py-[44px] max-md:py-9">
         <div className="mx-auto max-w-[760px] px-8 max-md:px-[22px]">
           <Reveal direction="up"><TextCard>
             <p className="text-[clamp(21px,2.2vw,27px)] leading-[1.45] text-ink">
-              Trabajo real: cada foto es un jardín que existe hoy en todo
-              Puerto Rico.
+              Las fotos de esta página son de trabajos nuestros.
             </p>
             <hr className="my-6 w-[75px] border-t-2 border-sage" />
             <p className="text-grey">
@@ -92,12 +91,10 @@ export default function ProyectosPage() {
               Proyecto Destacado
             </p>
             <h2 className="mb-4 font-display text-[clamp(28px,3.4vw,42px)] font-semibold uppercase leading-[1.1]">
-              Un Jardín, Dos Momentos
+              De día y de noche
             </h2>
             <p className="max-w-[640px] text-white/75">
-              El mismo xerojardín, de día y de noche. Roca volcánica, cactus
-              barril y un sistema de iluminación diseñado para que tu jardín
-              se vea igual de bien después del atardecer.
+              El mismo xerojardín fotografiado dos veces. Tiene roca volcánica, cactus barril y luces que marcan las plantas cuando oscurece.
             </p>
           </Reveal>
 
@@ -152,8 +149,7 @@ export default function ProyectosPage() {
         <div className="mx-auto max-w-[1320px] px-8 max-md:px-[22px]">
           <Reveal direction="fade"><TextCard tone="tan">
             <p className="text-[clamp(21px,2.2vw,27px)] leading-[1.45]">
-              Publicamos jardines nuevos cada semana. Síguenos en Instagram
-              para verlos primero.
+              En Instagram publicamos los trabajos más recientes.
             </p>
             <hr className="my-6 w-[75px] border-t-2 border-sage" />
             <GhostLink href={SOCIAL.instagram} target="_blank" rel="noopener noreferrer">
@@ -164,8 +160,8 @@ export default function ProyectosPage() {
       </section>
 
       <CtaBand
-        heading="¿Te gustó algo de lo que viste? Hablemos de tu jardín."
-        body="Escríbenos por WhatsApp con fotos de tu patio y una idea de lo que buscas, el estimado es gratis."
+        heading="¿Viste algo parecido a lo que quieres?"
+        body="Envíanos esa foto junto con las de tu patio. El estimado es gratis."
       />
     </main>
   );

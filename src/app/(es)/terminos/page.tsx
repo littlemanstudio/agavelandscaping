@@ -7,7 +7,7 @@ import { businessJsonLd, breadcrumbJsonLd } from "@/lib/schema";
 export const metadata: Metadata = {
   title: "Términos y Condiciones de Servicio",
   description:
-    "Conoce los términos y condiciones de AGAVE Landscaping PR: servicios de diseño y paisajismo, estimados gratis y cobertura en toda Puerto Rico.",
+    "Conoce los términos y condiciones de AGAVE Landscaping PR: servicios de diseño y paisajismo, estimados gratis y cobertura en todo Puerto Rico.",
   alternates: {
     canonical: "/terminos",
     languages: { es: `${SITE_URL}/terminos`, "es-PR": `${SITE_URL}/terminos`, "x-default": `${SITE_URL}/terminos` },
@@ -59,8 +59,7 @@ export default function TerminosPage() {
         <p>
           Los estimados se basan en la visita al lugar y la información que
           nos das. El alcance final, materiales y presupuesto se confirman
-          antes de iniciar cualquier trabajo, no movemos una piedra sin tu
-          aprobación.
+          antes de iniciar cualquier trabajo. No comenzamos sin tu aprobación.
         </p>
 
         <h2>Formulario de contacto</h2>

@@ -57,11 +57,10 @@ export default function HomePage() {
           <Reveal direction="down">
             <TextCard tone="sage" center>
             <p>
-              Trabajamos de cerca con cada cliente para entregar jardines
-              duraderos y de bajo mantenimiento.
+              Antes de diseñar vemos tu casa, el sol que recibe el patio y cómo quieres usarlo.
             </p>
             <hr className="mx-auto my-6 w-[75px] border-t-2 border-white" />
-            <p className="mb-9">Una selección de nuestros proyectos reales.</p>
+            <p className="mb-9">Jardines que hemos diseñado e instalado.</p>
             <GhostLink href="/proyectos" variant="light">
               Ver Todos los Proyectos
             </GhostLink>
@@ -104,7 +103,7 @@ export default function HomePage() {
             </h2>
             <p className="text-ink">
               Nuestra base está en Ponce, en la costa sur, donde el sol es fuerte y llueve menos. Por eso conocemos bien las
-              plantas, la roca y el riego que aguantan ese clima. Desde aquí salimos a trabajar en todo Puerto Rico.
+              plantas, la roca y el riego que resisten ese clima. Trabajamos en toda la isla.
             </p>
             <div className="mt-8">
               <GhostLink href="/paisajismo-en-ponce">Ver paisajismo en Ponce</GhostLink>
@@ -120,7 +119,7 @@ export default function HomePage() {
       <div id="contacto">
         <CtaBand
           heading="Cuéntanos cómo quieres tu jardín."
-          body="Escríbenos por WhatsApp con fotos de tu patio. Servimos todo Puerto Rico."
+          body="Mándanos fotos del patio por WhatsApp y dinos en qué pueblo está."
         />
       </div>
     </main>

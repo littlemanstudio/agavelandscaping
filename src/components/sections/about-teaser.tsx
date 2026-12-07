@@ -6,14 +6,14 @@ import type { Locale } from "@/lib/i18n";
 
 const copy = {
   es: {
-    lede: "Nos especializamos en diseño y desarrollo paisajista de jardines sostenibles y tropicales.",
-    body: "Diseñamos y construimos jardines completos para residencias y comercios en todo Puerto Rico, con roca volcánica, grava, grama natural y sintética, agaves y suculentas que aguantan nuestro clima.",
+    lede: "Diseñamos jardines tropicales y de bajo consumo de agua en Puerto Rico.",
+    body: "Diseñamos y construimos jardines completos para residencias y comercios en todo Puerto Rico, con roca volcánica, grava, grama natural y sintética, agaves y suculentas que resisten nuestro clima.",
     cta: "Conócenos",
     ctaHref: "/nosotros",
     alt: "Fundador de AGAVE Landscaping PR en un patio recién instalado con agaves y suculentas",
   },
   en: {
-    lede: "We specialize in landscape design and development for sustainable, tropical gardens.",
+    lede: "We design tropical, water-wise gardens in Puerto Rico.",
     body: "We design and build complete gardens for homes and businesses across Puerto Rico, using volcanic rock, gravel, natural and synthetic turf, and agaves and succulents built for our climate.",
     cta: "About Us",
     ctaHref: "/en/nosotros",

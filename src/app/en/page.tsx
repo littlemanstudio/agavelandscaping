@@ -58,11 +58,10 @@ export default function HomePageEn() {
           <Reveal direction="down">
             <TextCard tone="sage" center>
             <p>
-              We work closely with every client to deliver gardens that last
-              and are easy to maintain.
+              Before designing, we look at your house, how much sun the yard gets and how you want to use it.
             </p>
             <hr className="mx-auto my-6 w-[75px] border-t-2 border-white" />
-            <p className="mb-9">A selection of our real projects.</p>
+            <p className="mb-9">Gardens we have designed and installed.</p>
             <GhostLink href="/en/proyectos" variant="light">
               See All Projects
             </GhostLink>
@@ -101,7 +100,7 @@ export default function HomePageEn() {
       <div id="contacto">
         <CtaBand
           heading="Tell us how you want your garden."
-          body="Message us on WhatsApp with photos of your yard. We serve all of Puerto Rico."
+          body="Send photos of your yard on WhatsApp and tell us which town you are in."
           locale="en"
         />
       </div>

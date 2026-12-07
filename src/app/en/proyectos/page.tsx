@@ -65,7 +65,7 @@ export default function ProyectosPageEn() {
 
       <PageHero
         eyebrow="Projects"
-        title="Real Work"
+        title="Projects"
         subtitle="A selection of gardens we've designed and built across Puerto Rico."
       />
 
@@ -73,8 +73,7 @@ export default function ProyectosPageEn() {
         <div className="mx-auto max-w-[760px] px-8 max-md:px-[22px]">
           <Reveal direction="up"><TextCard>
             <p className="text-[clamp(21px,2.2vw,27px)] leading-[1.45] text-ink">
-              Real work: every photo is a garden that exists today, somewhere
-              in Puerto Rico.
+              The photos on this page show our own work.
             </p>
             <hr className="my-6 w-[75px] border-t-2 border-sage" />
             <p className="text-grey">
@@ -94,12 +93,10 @@ export default function ProyectosPageEn() {
               Featured Project
             </p>
             <h2 className="mb-4 font-display text-[clamp(28px,3.4vw,42px)] font-semibold uppercase leading-[1.1]">
-              One Garden, Two Moments
+              By Day and by Night
             </h2>
             <p className="max-w-[640px] text-white/75">
-              The same xeriscape, by day and by night. Volcanic rock, barrel
-              cactus, and a lighting system designed so your garden looks
-              just as good after sunset.
+              The same xeriscape photographed twice. It has volcanic rock, barrel cactus and lights that pick out the plants after dark.
             </p>
           </Reveal>
 
@@ -154,8 +151,7 @@ export default function ProyectosPageEn() {
         <div className="mx-auto max-w-[1320px] px-8 max-md:px-[22px]">
           <Reveal direction="fade"><TextCard tone="tan">
             <p className="text-[clamp(21px,2.2vw,27px)] leading-[1.45]">
-              We post new gardens every week. Follow us on Instagram to see
-              them first.
+              We post our latest jobs on Instagram.
             </p>
             <hr className="my-6 w-[75px] border-t-2 border-sage" />
             <GhostLink href={SOCIAL.instagram} target="_blank" rel="noopener noreferrer">
@@ -166,8 +162,8 @@ export default function ProyectosPageEn() {
       </section>
 
       <CtaBand
-        heading="See something you liked? Let's talk about your garden."
-        body="Message us on WhatsApp with photos of your yard and an idea of what you're looking for, the estimate is free."
+        heading="Did you see something close to what you want?"
+        body="Send us that picture along with photos of your yard. The estimate is free."
         locale="en"
       />
     </main>

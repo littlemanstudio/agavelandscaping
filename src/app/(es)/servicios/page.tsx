@@ -28,27 +28,27 @@ export const metadata: Metadata = {
 const services = [
   {
     title: "Jardín",
-    body: "Este es el que hacemos más. Te visitamos, medimos el terreno y diseñamos un jardín completo pensado para tu sol, tu suelo y cómo usas el espacio, cada casa recibe su propio plano. Roca volcánica, grava, grama y las plantas que aguantan el clima de Puerto Rico, todo instalado por el mismo equipo que lo diseñó.",
+    body: "Visitamos, medimos el terreno y preparamos un plano según el sol, el suelo y el uso que le das al patio. Trabajamos con roca volcánica, grava, grama y plantas que resisten el clima de Puerto Rico. El equipo que diseña también instala.",
   },
   {
     title: "Grama Artificial",
-    body: "Grama sintética de alta densidad que se ve verde los doce meses del año, sin importar cuánto llueva o deje de llover. Preparamos bien la base antes de instalar, que es lo que realmente decide si una grama artificial dura diez años o se ve mal en dos. Ideal si estás cansado de cortar césped cada semana.",
+    body: "Grama sintética de alta densidad que se mantiene verde sin riego y no se corta. Antes de instalarla nivelamos y preparamos la base, porque de eso depende cómo envejece.",
   },
   {
     title: "Upgrade de Jardín",
-    body: "No todo jardín necesita empezar de cero. Si ya tienes grama, plantas o piedra que sirven, trabajamos con eso: cambiamos lo que no funciona, sumamos grava nueva, iluminación o la estructura que le falta. Es la opción cuando el jardín no está mal, solo se quedó viejo.",
+    body: "Si ya tienes grama, plantas o piedra en buen estado, las conservamos. Cambiamos lo que está deteriorado y añadimos grava, iluminación o la estructura que haga falta.",
   },
   {
     title: "Mantenimiento Especializado de Jardín",
-    body: "Un jardín bien diseñado también necesita quien lo cuide. Nos encargamos de podar, fertilizar y revisar el riego y la iluminación con la frecuencia que tu jardín necesita. La meta es que se vea como el día que lo entregamos.",
+    body: "Podamos, fertilizamos y revisamos el riego y la iluminación. La frecuencia se acuerda según las plantas y el tamaño del jardín.",
   },
   {
     title: "Sistema de Riego",
-    body: "Riego automático diseñado por zonas, porque un agave y una grama no necesitan la misma agua ni la misma frecuencia. Una vez instalado, tu jardín se riega solo, temprano en la mañana o de noche, sin que tengas que acordarte. Y si te vas de viaje dos semanas, el jardín sigue su rutina sin ti.",
+    body: "Riego automático dividido por zonas: el agave recibe poca agua y la grama natural, más. Se programa para temprano en la mañana o de noche y sigue funcionando cuando estás de viaje.",
   },
   {
     title: "Sistema de Iluminación Solar/Eléctrico",
-    body: "Un jardín bonito de día y apagado de noche solo se disfruta la mitad del tiempo. Instalamos luces solares o eléctricas colocadas para resaltar tus plantas y caminos. De paso, un patio bien iluminado se ve cuidado y disuade a quien no debería estar ahí.",
+    body: "Instalamos luces solares o eléctricas dirigidas a las plantas y los caminos, para usar el patio de noche y caminar con visibilidad.",
   },
 ];
 
@@ -71,19 +71,19 @@ export default function ServiciosPage() {
         }}
       />
 
-      <PageHero eyebrow="Servicios" title="Nuestros Servicios" subtitle="Seis servicios, del diseño a la instalación." />
+      <PageHero eyebrow="Servicios" title="Nuestros Servicios" subtitle="Jardines, grama artificial, riego e iluminación." />
 
       <EditorialSplit image="/img/photos/crew-trees-on-truck-poster.jpg" video="/videos/crew-trees-on-truck.mp4" imageAlt="Agave y sansevieria en un cantero de roca clara">
         <p className="mb-3.5 text-[13px] font-bold uppercase tracking-[0.28em] text-sage-deep">
-          De Boceto a Instalación
+          Qué hacemos
         </p>
         <h2 className="mb-11 font-display text-[clamp(40px,5.2vw,72px)] font-semibold uppercase leading-[1.04] text-ink">
-          Seis servicios,
+          Diseño, instalación
           <br />
-          un solo equipo.
+          y cuidado.
         </h2>
         <p className="mb-8 text-ink">
-          Cada servicio se contrata por separado o combinado. Cada estimado empieza con una visita. Toca un servicio para ver de qué se trata.
+          Puedes contratar un servicio o combinar varios. El estimado empieza con una visita. Toca un nombre para ver los detalles.
         </p>
         <ServiceAccordion items={services} />
         <div className="mt-9">
@@ -93,7 +93,7 @@ export default function ServiciosPage() {
 
       <CtaBand
         heading="¿Cuál servicio necesita tu jardín?"
-        body="Escríbenos por WhatsApp con fotos de tu patio y te decimos por dónde empezar."
+        body="Si no sabes cuál, cuéntanos qué te molesta del patio y te orientamos."
       />
     </main>
   );

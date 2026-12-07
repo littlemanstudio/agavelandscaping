@@ -60,8 +60,7 @@ export default function ContactoPage() {
             </p>
             <hr className="my-6 w-[75px] border-t-2 border-sage" />
             <p className="text-grey">
-              Escríbenos por WhatsApp con fotos de tu patio. Servimos todo Puerto
-              Rico y coordinamos una visita.
+              Envía fotos del patio por WhatsApp. Trabajamos en todo Puerto Rico.
             </p>
             <div className="mt-8 flex flex-wrap gap-4">
               <GhostLink href={WHATSAPP_URL} target="_blank" rel="noopener noreferrer">
@@ -89,7 +88,7 @@ export default function ContactoPage() {
               Ponce, Puerto Rico
             </h2>
             <p className="text-grey">
-              Servimos todo Puerto Rico.
+              Trabajamos en toda la isla.
               <br />
               <a href={`mailto:${EMAIL}`} className="hover:text-sage-deep">
                 {EMAIL}
@@ -116,11 +115,11 @@ export default function ContactoPage() {
 
       <SkimmerGrid
         eyebrow="Qué Esperar"
-        title="Del mensaje a la visita, así de simple."
+        title="Después de escribirnos."
         items={[
           { title: "Respuesta en Pocas Horas.", body: "Atendemos los mensajes de WhatsApp y las llamadas, por lo general en un plazo de pocas horas." },
-          { title: "Visita y Diseño en Sitio.", body: "Medimos el área real y te presentamos el diseño antes de mover una piedra." },
-          { title: "Sin Presión de Venta.", body: "Te tomas tu tiempo, sin compromiso de continuar.", fullWidth: true },
+          { title: "Visita y Diseño en Sitio.", body: "Medimos el área real y te enseñamos el diseño antes de comenzar la obra." },
+          { title: "Tú decides.", body: "Ver el diseño y el estimado no te obliga a contratar.", fullWidth: true },
         ]}
       />
     </main>

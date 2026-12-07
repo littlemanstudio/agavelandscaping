@@ -13,7 +13,7 @@ import { HtmlLangSync } from "@/components/layout/html-lang-sync";
 export const metadata: Metadata = {
   metadataBase: new URL(SITE_URL),
   title: {
-    template: `%s | ${SITE_NAME} | Ponce, Puerto Rico`,
+    template: `%s | ${SITE_NAME}`,
     default: `${SITE_NAME} | Diseño y Paisajismo en Ponce, PR`,
   },
 };

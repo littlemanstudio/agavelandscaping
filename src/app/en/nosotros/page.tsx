@@ -48,7 +48,7 @@ export default function NosotrosPageEn() {
         }}
       />
 
-      <PageHero eyebrow="About" title="Who We Are" subtitle="From sketch to the last stone." />
+      <PageHero eyebrow="About" title="Who We Are" subtitle="Garden design and construction, based in Ponce." />
 
       <SplitSection rounded image="/img/photos/founder-portrait.jpg" imageAlt="AGAVE Landscaping PR founder in a freshly installed patio with agaves and succulents">
         <p className="text-[clamp(21px,2.2vw,27px)] leading-[1.45] text-ink">
@@ -76,7 +76,7 @@ export default function NosotrosPageEn() {
 
       <SkimmerGrid
         eyebrow="How We Work"
-        title="From first contact to final design."
+        title="Before we install."
         items={[
           {
             title: "On-Site Design.",
@@ -84,7 +84,7 @@ export default function NosotrosPageEn() {
           },
           {
             title: "Estimate via WhatsApp.",
-            body: "Send us photos of your yard and an idea of what you're looking for, we respond fast, no commitment.",
+            body: "Send photos of your yard and an idea of what you want. Replying commits you to nothing.",
           },
         ]}
       />
@@ -106,7 +106,7 @@ export default function NosotrosPageEn() {
 
       <CtaBand
         heading="Tell us how you want your garden."
-        body="Message us on WhatsApp with photos of your yard and we will set up the visit."
+        body="A few photos of the yard are enough to set up the visit."
         locale="en"
       />
     </main>

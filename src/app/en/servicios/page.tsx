@@ -29,27 +29,27 @@ export const metadata: Metadata = {
 const services = [
   {
     title: "Garden Design",
-    body: "This is what we do most. We visit, measure the site, and design a complete garden built around your sun, your soil, and how you use the space. Every property gets its own layout. Volcanic rock, gravel, turf, and the plants that hold up to Puerto Rico's climate, all installed by the same team that designed it.",
+    body: "We visit, measure the site and draw a plan around the sun, the soil and how you use the yard. We work with volcanic rock, gravel, turf and plants suited to Puerto Rico's climate. The crew that designs it also installs it.",
   },
   {
     title: "Artificial Turf",
-    body: "High-density synthetic turf that looks green all twelve months of the year, no matter how much it rains or doesn't. We prep the base properly before installing, which is what actually decides whether artificial turf lasts ten years or looks bad in two. Ideal if you're tired of mowing every week.",
+    body: "High-density synthetic turf that stays green without watering and never needs mowing. We level and prepare the base first, because that decides how the turf ages.",
   },
   {
     title: "Garden Upgrade",
-    body: "Not every garden needs to start from zero. If you already have turf, plants, or stone that still work, we build on that: swap out what isn't working, add fresh gravel, lighting, or the structure it's missing. It's the option when the garden isn't bad, it just got old.",
+    body: "If your turf, plants or stone are still in good shape, we keep them. We replace what has worn out and add gravel, lighting or whatever structure is missing.",
   },
   {
     title: "Specialized Garden Maintenance",
-    body: "A well-designed garden also needs someone to look after it. We handle pruning, fertilizing, and checking irrigation and lighting on the schedule your garden needs. The goal is for it to look like the day we handed it over.",
+    body: "We prune, fertilize and check irrigation and lighting. The visit schedule depends on the plants and the size of the garden.",
   },
   {
     title: "Irrigation System",
-    body: "Automatic irrigation designed by zone, because an agave and a lawn don't need the same water or the same frequency. Once installed, your garden waters itself, early morning or at night, without you having to remember. And if you travel for two weeks, the garden keeps its routine without you.",
+    body: "Automatic irrigation split into zones, so agaves get little water and natural grass gets more. It runs early in the morning or at night, including while you are away.",
   },
   {
     title: "Solar/Electric Lighting System",
-    body: "A garden that's beautiful by day and dark at night is only enjoyed half the time. We install solar or electric lights placed to highlight your plants and paths. As a bonus, a well-lit patio looks cared for and discourages anyone who shouldn't be there.",
+    body: "We install solar or electric lights aimed at plants and paths, so you can use the yard and see where you walk at night.",
   },
 ];
 
@@ -72,19 +72,19 @@ export default function ServiciosPageEn() {
         }}
       />
 
-      <PageHero eyebrow="Services" title="Our Services" subtitle="Six services, from design to installation." />
+      <PageHero eyebrow="Services" title="Our Services" subtitle="Gardens, artificial turf, irrigation and lighting." />
 
       <EditorialSplit image="/img/photos/crew-trees-on-truck-poster.jpg" video="/videos/crew-trees-on-truck.mp4" imageAlt="Agave and snake plant in a light rock bed">
         <p className="mb-3.5 text-[13px] font-bold uppercase tracking-[0.28em] text-sage-deep">
-          From Sketch to Installation
+          What We Do
         </p>
         <h2 className="mb-11 font-display text-[clamp(40px,5.2vw,72px)] font-semibold uppercase leading-[1.04] text-ink">
-          Six Services,
+          Design, Installation
           <br />
-          One Crew.
+          and Care.
         </h2>
         <p className="mb-8 text-ink">
-          Every service can be booked separately or combined. Every estimate starts with a visit. Tap a service to see what it covers.
+          Book one service or combine several. The estimate starts with a visit. Tap a name for details.
         </p>
         <ServiceAccordion items={services} />
         <div className="mt-9">
@@ -94,7 +94,7 @@ export default function ServiciosPageEn() {
 
       <CtaBand
         heading="Which service does your garden need?"
-        body="Message us on WhatsApp with photos of your yard and we will tell you where to start."
+        body="Not sure which one? Tell us what bothers you about the yard and we will point you to the right service."
         locale="en"
       />
     </main>
