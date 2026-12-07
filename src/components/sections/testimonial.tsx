@@ -1,4 +1,5 @@
 import { Reveal } from "@/components/motion/reveal";
+import { TextCard } from "@/components/ui/text-card";
 import type { Locale } from "@/lib/i18n";
 
 const copy = {
@@ -22,9 +23,10 @@ export function Testimonial({ locale = "es" }: { locale?: Locale }) {
   const t = copy[locale];
 
   return (
-    <section className="py-[92px] max-md:py-16">
+    <section className="py-[56px] max-md:py-10">
       <Reveal direction="fade">
-        <div className="mx-auto max-w-[760px] px-8 text-center max-md:px-[22px]">
+        <div className="mx-auto max-w-[760px] px-8 max-md:px-[22px]">
+          <TextCard center>
           <p className="mb-3.5 text-[13px] font-bold uppercase tracking-[0.28em] text-sage-deep">{t.eyebrow}</p>
           <hr className="mx-auto my-6 w-[75px] border-t-2 border-sage" />
           <blockquote className="text-[clamp(19px,2vw,23px)] leading-[1.5] text-ink">{t.quote}</blockquote>
@@ -32,6 +34,7 @@ export function Testimonial({ locale = "es" }: { locale?: Locale }) {
             <strong>Rafael Caballero</strong> &middot; {t.source}
           </p>
           <p className="mt-1 text-sm text-grey/80">{t.also}</p>
+          </TextCard>
         </div>
       </Reveal>
     </section>

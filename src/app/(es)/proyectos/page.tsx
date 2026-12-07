@@ -1,3 +1,4 @@
+import { TextCard } from "@/components/ui/text-card";
 import type { Metadata } from "next";
 import Image from "next/image";
 import { PageHero } from "@/components/sections/page-hero";
@@ -67,9 +68,9 @@ export default function ProyectosPage() {
         subtitle="Una selección de jardines que diseñamos y construimos en Puerto Rico."
       />
 
-      <section className="py-[68px] max-md:py-[52px]">
+      <section className="py-[44px] max-md:py-9">
         <div className="mx-auto max-w-[760px] px-8 max-md:px-[22px]">
-          <Reveal direction="up">
+          <Reveal direction="up"><TextCard>
             <p className="text-[clamp(21px,2.2vw,27px)] leading-[1.45] text-ink">
               Trabajo real: cada foto es un jardín que existe hoy en todo
               Puerto Rico.
@@ -80,11 +81,11 @@ export default function ProyectosPage() {
               caminos de piedra, cada uno diseñado para su propio terreno. Si
               algo de lo que ves aquí se parece a lo que imaginas, escríbenos.
             </p>
-          </Reveal>
+          </TextCard></Reveal>
         </div>
       </section>
 
-      <section className="bg-ink py-[92px] text-white max-md:py-16">
+      <section className="bg-ink py-[56px] text-white max-md:py-10">
         <div className="mx-auto max-w-[1320px] px-8 max-md:px-[22px]">
           <Reveal direction="fade">
             <p className="mb-3.5 text-[13px] font-bold uppercase tracking-[0.28em] text-sage">
@@ -141,15 +142,15 @@ export default function ProyectosPage() {
         </div>
       </section>
 
-      <section className="py-[92px] max-md:py-16">
+      <section className="py-[56px] max-md:py-10">
         <div className="mx-auto max-w-[1320px] px-8 max-md:px-[22px]">
           <MasonryGallery items={gallery} />
         </div>
       </section>
 
-      <section className="bg-tan py-[68px] text-ink max-md:py-[52px]">
+      <section className="bg-tan py-[44px] text-ink max-md:py-9">
         <div className="mx-auto max-w-[1320px] px-8 max-md:px-[22px]">
-          <Reveal direction="fade">
+          <Reveal direction="fade"><TextCard tone="tan">
             <p className="text-[clamp(21px,2.2vw,27px)] leading-[1.45]">
               Publicamos jardines nuevos cada semana. Síguenos en Instagram
               para verlos primero.
@@ -158,7 +159,7 @@ export default function ProyectosPage() {
             <GhostLink href={SOCIAL.instagram} target="_blank" rel="noopener noreferrer">
               Síguenos
             </GhostLink>
-          </Reveal>
+          </TextCard></Reveal>
         </div>
       </section>
 

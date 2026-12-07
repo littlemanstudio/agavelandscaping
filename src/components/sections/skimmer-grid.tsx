@@ -1,3 +1,4 @@
+import { TextCard } from "@/components/ui/text-card";
 import { Reveal } from "@/components/motion/reveal";
 
 export type SkimmerItem = {
@@ -18,9 +19,9 @@ export function SkimmerGrid({
   tight?: boolean;
 }) {
   return (
-    <section className={`bg-tan text-ink ${tight ? "py-[68px] max-md:py-[52px]" : "py-[92px] max-md:py-16"}`}>
+    <section className={`bg-tan text-ink ${tight ? "py-[44px] max-md:py-9" : "py-[56px] max-md:py-10"}`}>
       <div className="mx-auto max-w-[980px] px-8 max-md:px-[22px]">
-        <Reveal direction="fade">
+        <Reveal direction="fade"><TextCard tone="tan">
           <p className="mb-3.5 text-[13px] font-bold uppercase tracking-[0.28em] text-ink">{eyebrow}</p>
           <h2 className="mb-9 font-display text-[clamp(24px,3vw,38px)] font-medium uppercase leading-[1.25] tracking-[0.03em]">
             {title}
@@ -34,7 +35,7 @@ export function SkimmerGrid({
               </p>
             ))}
           </div>
-        </Reveal>
+        </TextCard></Reveal>
       </div>
     </section>
   );

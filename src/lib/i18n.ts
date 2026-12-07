@@ -50,5 +50,9 @@ export function localePath(pathname: string, targetLocale: Locale): string {
   const esPath = isEnglish ? pathname.slice(3) || "/" : pathname;
 
   if (targetLocale === "es") return esPath;
+  // Spanish-only pages (the Ponce landing page) have no English twin: send English readers to the English home page.
+  if (SPANISH_ONLY.has(esPath)) return "/en";
   return esPath === "/" ? "/en" : `/en${esPath}`;
 }
+
+const SPANISH_ONLY = new Set(["/paisajismo-en-ponce"]);

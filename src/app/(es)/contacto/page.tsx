@@ -1,3 +1,4 @@
+import { TextCard } from "@/components/ui/text-card";
 import type { Metadata } from "next";
 import { PageHero } from "@/components/sections/page-hero";
 import { SkimmerGrid } from "@/components/sections/skimmer-grid";
@@ -51,9 +52,9 @@ export default function ContactoPage() {
         subtitle="El estimado es gratis. Escríbenos y coordinamos una visita."
       />
 
-      <section className="py-[92px] max-md:py-16">
+      <section className="py-[56px] max-md:py-10">
         <div className="mx-auto grid max-w-[1320px] gap-12 px-8 max-md:px-[22px] lg:grid-cols-2">
-          <Reveal direction="left">
+          <Reveal direction="left"><TextCard>
             <p className="text-[clamp(21px,2.2vw,27px)] leading-[1.45] text-ink">
               Cuéntanos cómo quieres tu jardín. Nos encantaría escucharte.
             </p>
@@ -74,6 +75,7 @@ export default function ContactoPage() {
                 {PHONE_DISPLAY}
               </a>
             </div>
+            </TextCard>
             <div className="mt-10 bg-tan p-6 max-md:p-5">
               <p className="mb-5 text-[13px] font-bold uppercase tracking-[0.28em] text-sage-deep">
                 Solicita tu Estimado
@@ -82,7 +84,7 @@ export default function ContactoPage() {
             </div>
           </Reveal>
 
-          <Reveal direction="right" delay={300}>
+          <Reveal direction="right" delay={300}><TextCard>
             <p className="mb-3.5 text-[13px] font-bold uppercase tracking-[0.28em] text-sage-deep">Información</p>
             <h2 className="mb-6 font-display text-[clamp(28px,3.4vw,42px)] font-semibold uppercase text-ink">
               Ponce, Puerto Rico
@@ -108,7 +110,7 @@ export default function ContactoPage() {
                 <FacebookIcon className="size-[21px]" />
               </a>
             </div>
-          </Reveal>
+          </TextCard></Reveal>
         </div>
       </section>
 

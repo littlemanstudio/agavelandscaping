@@ -34,7 +34,7 @@ export function CrewReel({
   };
 
   return (
-    <section className="overflow-hidden bg-ink py-[92px] max-md:py-16">
+    <section className="overflow-hidden bg-ink py-[56px] max-md:py-10">
       <div className="mx-auto flex max-w-[1320px] items-end justify-between gap-8 px-8 max-md:px-[22px]">
         <Reveal direction="up">
           <p className="mb-3.5 text-[13px] font-bold uppercase tracking-[0.28em] text-sage">

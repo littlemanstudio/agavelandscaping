@@ -1,3 +1,4 @@
+import { TextCard } from "@/components/ui/text-card";
 import type { Metadata } from "next";
 import Image from "next/image";
 import { PageHero } from "@/components/sections/page-hero";
@@ -68,9 +69,9 @@ export default function ProyectosPageEn() {
         subtitle="A selection of gardens we've designed and built across Puerto Rico."
       />
 
-      <section className="py-[68px] max-md:py-[52px]">
+      <section className="py-[44px] max-md:py-9">
         <div className="mx-auto max-w-[760px] px-8 max-md:px-[22px]">
-          <Reveal direction="up">
+          <Reveal direction="up"><TextCard>
             <p className="text-[clamp(21px,2.2vw,27px)] leading-[1.45] text-ink">
               Real work: every photo is a garden that exists today, somewhere
               in Puerto Rico.
@@ -82,11 +83,11 @@ export default function ProyectosPageEn() {
               something you see here looks like what you're picturing, write
               to us.
             </p>
-          </Reveal>
+          </TextCard></Reveal>
         </div>
       </section>
 
-      <section className="bg-ink py-[92px] text-white max-md:py-16">
+      <section className="bg-ink py-[56px] text-white max-md:py-10">
         <div className="mx-auto max-w-[1320px] px-8 max-md:px-[22px]">
           <Reveal direction="fade">
             <p className="mb-3.5 text-[13px] font-bold uppercase tracking-[0.28em] text-sage">
@@ -143,15 +144,15 @@ export default function ProyectosPageEn() {
         </div>
       </section>
 
-      <section className="py-[92px] max-md:py-16">
+      <section className="py-[56px] max-md:py-10">
         <div className="mx-auto max-w-[1320px] px-8 max-md:px-[22px]">
           <MasonryGallery items={gallery} />
         </div>
       </section>
 
-      <section className="bg-tan py-[68px] text-ink max-md:py-[52px]">
+      <section className="bg-tan py-[44px] text-ink max-md:py-9">
         <div className="mx-auto max-w-[1320px] px-8 max-md:px-[22px]">
-          <Reveal direction="fade">
+          <Reveal direction="fade"><TextCard tone="tan">
             <p className="text-[clamp(21px,2.2vw,27px)] leading-[1.45]">
               We post new gardens every week. Follow us on Instagram to see
               them first.
@@ -160,7 +161,7 @@ export default function ProyectosPageEn() {
             <GhostLink href={SOCIAL.instagram} target="_blank" rel="noopener noreferrer">
               Follow Us
             </GhostLink>
-          </Reveal>
+          </TextCard></Reveal>
         </div>
       </section>
 

@@ -1,3 +1,4 @@
+import { TextCard } from "@/components/ui/text-card";
 import type { Metadata } from "next";
 import { HeroSlider } from "@/components/sections/hero-slider";
 import { AboutTeaser } from "@/components/sections/about-teaser";
@@ -51,9 +52,10 @@ export default function HomePage() {
       <HeroSlider />
       <AboutTeaser />
 
-      <section className="bg-sage py-[92px] text-white max-md:py-16">
-        <div className="mx-auto max-w-[900px] px-8 text-center max-md:px-[22px]">
+      <section className="bg-sage py-[56px] text-white max-md:py-10">
+        <div className="mx-auto max-w-[900px] px-8 max-md:px-[22px]">
           <Reveal direction="down">
+            <TextCard tone="sage" center>
             <p>
               Trabajamos de cerca con cada cliente para entregar jardines
               duraderos y de bajo mantenimiento.
@@ -63,6 +65,7 @@ export default function HomePage() {
             <GhostLink href="/proyectos" variant="light">
               Ver Todos los Proyectos
             </GhostLink>
+            </TextCard>
           </Reveal>
         </div>
 
@@ -94,9 +97,10 @@ export default function HomePage() {
         </div>
       </EditorialSplit>
 
-      <section className="py-[92px] max-md:py-16">
-        <div className="mx-auto max-w-[900px] px-8 text-center max-md:px-[22px]">
+      <section className="py-[56px] max-md:py-10">
+        <div className="mx-auto max-w-[900px] px-8 max-md:px-[22px]">
           <Reveal direction="down">
+            <TextCard center>
             <p className="mb-3.5 text-[13px] font-bold uppercase tracking-[0.28em] text-sage-deep">Desde Ponce, para todo Puerto Rico</p>
             <h2 className="mb-6 font-display text-[clamp(34px,4.4vw,60px)] font-semibold uppercase leading-[1.04] text-ink">
               Paisajismo en Ponce
@@ -108,6 +112,7 @@ export default function HomePage() {
             <div className="mt-8">
               <GhostLink href="/paisajismo-en-ponce">Ver paisajismo en Ponce</GhostLink>
             </div>
+            </TextCard>
           </Reveal>
         </div>
       </section>

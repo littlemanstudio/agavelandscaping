@@ -2,6 +2,7 @@ import Image from "next/image";
 import type { ReactNode } from "react";
 import { Reveal } from "@/components/motion/reveal";
 import { InViewVideo } from "@/components/ui/in-view-video";
+import { TextCard } from "@/components/ui/text-card";
 
 export function SplitSection({
   id,
@@ -19,9 +20,9 @@ export function SplitSection({
   children: ReactNode;
 }) {
   return (
-    <section id={id} className="py-[92px] max-md:py-16">
+    <section id={id} className="py-[56px] max-md:py-10">
       <div className="mx-auto grid max-w-[1320px] items-center gap-12 px-8 max-md:px-[22px] lg:grid-cols-[1fr_0.72fr]">
-        <Reveal direction="left">{children}</Reveal>
+        <Reveal direction="left"><TextCard>{children}</TextCard></Reveal>
 
         <Reveal direction="right" delay={300}>
           <div className={`relative aspect-square overflow-hidden bg-tan/40${rounded ? " rounded-3xl" : ""}`}>

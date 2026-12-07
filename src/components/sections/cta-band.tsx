@@ -30,7 +30,7 @@ export function CtaBand({
   const y = useTransform(scrollYProgress, [0, 1], ["-18%", "18%"]);
 
   return (
-    <section ref={ref} className="relative overflow-hidden py-24 max-md:py-16">
+    <section ref={ref} className="relative overflow-hidden py-24 max-md:py-10">
       <motion.div style={{ y }} className="absolute inset-x-0 -top-[18%] -bottom-[18%]" aria-hidden="true">
         <Image
           src="/img/photos/agave-barrel-cactus-bowl.jpg"

@@ -30,7 +30,7 @@ export function EditorialSplit({
           />
         )}
       </div>
-      <div className="bg-paper px-7 py-[88px] max-md:px-[22px] max-md:py-16 lg:px-[clamp(28px,5vw,96px)]">
+      <div className="bg-paper px-7 py-[88px] max-md:px-[22px] max-md:py-10 lg:px-[clamp(28px,5vw,96px)]">
         <Reveal direction="fade">{children}</Reveal>
       </div>
     </section>

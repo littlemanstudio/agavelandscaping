@@ -1,4 +1,5 @@
 import Image from "next/image";
+import { TextCard } from "@/components/ui/text-card";
 import { Reveal } from "@/components/motion/reveal";
 import { GhostLink } from "@/components/ui/ghost-button";
 import type { Locale } from "@/lib/i18n";
@@ -24,16 +25,16 @@ export function AboutTeaser({ locale = "es" }: { locale?: Locale }) {
   const t = copy[locale];
 
   return (
-    <section id="intro" className="py-[92px] max-md:py-16">
+    <section id="intro" className="py-[56px] max-md:py-10">
       <div className="mx-auto grid max-w-[1320px] items-center gap-12 px-8 max-md:px-[22px] lg:grid-cols-[1fr_0.72fr]">
-        <Reveal direction="left">
+        <Reveal direction="left"><TextCard>
           <p className="text-[clamp(24px,2.6vw,32px)] leading-[1.4] text-ink">{t.lede}</p>
           <hr className="my-6 w-[75px] border-t-2 border-sage" />
           <p className="text-grey">{t.body}</p>
           <div className="mt-7">
             <GhostLink href={t.ctaHref}>{t.cta}</GhostLink>
           </div>
-        </Reveal>
+        </TextCard></Reveal>
 
         <Reveal direction="right" delay={300}>
           <div className="relative aspect-square overflow-hidden rounded-3xl bg-tan/40">

@@ -1,6 +1,7 @@
 import Image from "next/image";
 import { Reveal } from "@/components/motion/reveal";
 import { GhostLink } from "@/components/ui/ghost-button";
+import { TextCard } from "@/components/ui/text-card";
 import { SOCIAL } from "@/lib/constants";
 import type { Locale } from "@/lib/i18n";
 
@@ -59,13 +60,13 @@ export function InstagramGrid({ locale = "es" }: { locale?: Locale }) {
     <section className="py-16">
       <div className="mx-auto max-w-[1320px] px-8 max-md:px-[22px]">
         <Reveal direction="fade">
-          <div className="mb-8">
+          <TextCard className="mb-8 max-w-[640px]">
             <p className="text-[clamp(21px,2.2vw,27px)] leading-[1.45] text-ink">{t.intro}</p>
             <hr className="my-6 w-[75px] border-t-2 border-sage" />
             <GhostLink href={SOCIAL.instagram} target="_blank" rel="noopener noreferrer">
               {t.cta}
             </GhostLink>
-          </div>
+          </TextCard>
         </Reveal>
 
         <Reveal direction="fade" delay={300}>

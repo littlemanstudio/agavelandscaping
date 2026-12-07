@@ -1,3 +1,4 @@
+import { TextCard } from "@/components/ui/text-card";
 import type { Metadata } from "next";
 import { HeroSlider } from "@/components/sections/hero-slider";
 import { AboutTeaser } from "@/components/sections/about-teaser";
@@ -52,9 +53,10 @@ export default function HomePageEn() {
       <HeroSlider locale="en" />
       <AboutTeaser locale="en" />
 
-      <section className="bg-sage py-[92px] text-white max-md:py-16">
-        <div className="mx-auto max-w-[900px] px-8 text-center max-md:px-[22px]">
+      <section className="bg-sage py-[56px] text-white max-md:py-10">
+        <div className="mx-auto max-w-[900px] px-8 max-md:px-[22px]">
           <Reveal direction="down">
+            <TextCard tone="sage" center>
             <p>
               We work closely with every client to deliver gardens that last
               and are easy to maintain.
@@ -64,6 +66,7 @@ export default function HomePageEn() {
             <GhostLink href="/en/proyectos" variant="light">
               See All Projects
             </GhostLink>
+            </TextCard>
           </Reveal>
         </div>
 

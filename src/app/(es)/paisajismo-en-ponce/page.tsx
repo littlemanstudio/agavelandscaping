@@ -1,3 +1,4 @@
+import { TextCard } from "@/components/ui/text-card";
 import type { Metadata } from "next";
 import Image from "next/image";
 import { PageHero } from "@/components/sections/page-hero";
@@ -78,16 +79,16 @@ export default function PoncePage() {
         </p>
       </SplitSection>
 
-      <section className="bg-sage py-[92px] text-white max-md:py-16">
-        <div className="mx-auto grid max-w-[1320px] gap-12 px-8 max-md:px-[22px] md:grid-cols-2">
-          <Reveal direction="left">
+      <section className="bg-sage py-[56px] text-white max-md:py-10">
+        <div className="mx-auto grid max-w-[1320px] items-start gap-12 px-8 max-md:px-[22px] md:grid-cols-2">
+          <Reveal direction="left"><TextCard tone="sage">
             <h2 className="mb-6 font-display text-[clamp(32px,3.8vw,52px)] font-semibold uppercase leading-[1.04]">Qué hacemos en Ponce</h2>
             <ul className="space-y-2 text-[18px]">
               {servicios.map((s) => <li key={s}>{s}</li>)}
             </ul>
             <div className="mt-8"><GhostLink href="/servicios" variant="light">Ver los servicios</GhostLink></div>
-          </Reveal>
-          <Reveal direction="right" delay={200}>
+          </TextCard></Reveal>
+          <Reveal direction="right" delay={200}><TextCard tone="sage">
             <h2 className="mb-6 font-display text-[clamp(32px,3.8vw,52px)] font-semibold uppercase leading-[1.04]">Cómo trabajamos</h2>
             <ol className="list-decimal space-y-2 pl-6 text-[18px]">
               <li>Nos escribes por WhatsApp con fotos de tu patio.</li>
@@ -95,11 +96,11 @@ export default function PoncePage() {
               <li>Te mostramos el diseño antes de mover una piedra.</li>
               <li>El mismo equipo que lo diseñó lo instala.</li>
             </ol>
-          </Reveal>
+          </TextCard></Reveal>
         </div>
       </section>
 
-      <section className="py-[92px] max-md:py-16">
+      <section className="py-[56px] max-md:py-10">
         <div className="mx-auto max-w-[1320px] px-8 max-md:px-[22px]">
           <Reveal direction="down">
             <h2 className="mb-8 font-display text-[clamp(32px,3.8vw,52px)] font-semibold uppercase leading-[1.04] text-ink">Trabajos en el sur</h2>
@@ -122,8 +123,8 @@ export default function PoncePage() {
         </div>
       </section>
 
-      <section className="pb-[92px] max-md:pb-16">
-        <div className="mx-auto max-w-[900px] px-8 max-md:px-[22px]">
+      <section className="pb-[56px] max-md:pb-10">
+        <div className="mx-auto max-w-[900px] px-8 max-md:px-[22px]"><TextCard>
           <h2 className="mb-6 font-display text-[clamp(32px,3.8vw,52px)] font-semibold uppercase leading-[1.04] text-ink">Preguntas frecuentes</h2>
           <div className="divide-y divide-ink/15 border-y border-ink/15">
             {faq.map((f) => (
@@ -133,7 +134,7 @@ export default function PoncePage() {
               </div>
             ))}
           </div>
-        </div>
+        </TextCard></div>
       </section>
 
       <CtaBand
