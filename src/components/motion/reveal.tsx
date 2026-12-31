@@ -18,13 +18,17 @@ export function Reveal({
   direction = "up",
   delay = 0,
   className,
+  eager = false,
   children,
 }: {
   direction?: keyof typeof offsets;
   delay?: number;
   className?: string;
+  /** Above the fold: show at once instead of waiting for the script. */
+  eager?: boolean;
   children: ReactNode;
 }) {
+  if (eager) return <div className={className}>{children}</div>;
   const offset = offsets[direction];
 
   return (

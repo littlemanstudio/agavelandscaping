@@ -167,6 +167,7 @@ export function ContactForm({ locale = "es" }: { locale?: Locale }) {
                   inputMode={key === "telefono" ? "tel" : "text"}
                   autoComplete={key === "telefono" ? "tel" : "name"}
                   aria-describedby="lf-step-note"
+                  aria-invalid={!!problem}
                   className={fieldClass}
                 />
               </div>

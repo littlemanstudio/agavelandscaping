@@ -25,7 +25,7 @@ export function LanguageToggle({
       <Link
         href={localePath(pathname, "es")}
         aria-current={locale === "es" ? "true" : undefined}
-        className={cn("transition-opacity", locale === "es" ? "opacity-100" : "opacity-55 hover:opacity-100")}
+        className={cn(locale === "es" ? "underline underline-offset-4" : "hover:underline")}
       >
         Es
       </Link>
@@ -35,7 +35,7 @@ export function LanguageToggle({
       <Link
         href={localePath(pathname, "en")}
         aria-current={locale === "en" ? "true" : undefined}
-        className={cn("transition-opacity", locale === "en" ? "opacity-100" : "opacity-55 hover:opacity-100")}
+        className={cn(locale === "en" ? "underline underline-offset-4" : "hover:underline")}
       >
         En
       </Link>

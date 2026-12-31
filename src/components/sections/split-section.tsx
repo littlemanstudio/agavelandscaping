@@ -10,6 +10,7 @@ export function SplitSection({
   imageAlt,
   video,
   rounded = false,
+  eager = false,
   children,
 }: {
   id?: string;
@@ -17,14 +18,15 @@ export function SplitSection({
   imageAlt: string;
   video?: string;
   rounded?: boolean;
+  eager?: boolean;
   children: ReactNode;
 }) {
   return (
     <section id={id} className="py-[56px] max-md:py-10">
       <div className="mx-auto grid max-w-[1320px] items-center gap-12 px-8 max-md:px-[22px] lg:grid-cols-[1fr_0.72fr]">
-        <Reveal direction="left"><TextCard>{children}</TextCard></Reveal>
+        <Reveal direction="left" eager={eager}><TextCard>{children}</TextCard></Reveal>
 
-        <Reveal direction="right" delay={300}>
+        <Reveal direction="right" delay={300} eager={eager}>
           <div className={`relative aspect-square overflow-hidden bg-tan/40${rounded ? " rounded-3xl" : ""}`}>
             {video ? (
               <InViewVideo src={video} poster={image} />

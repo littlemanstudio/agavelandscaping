@@ -49,7 +49,7 @@ export default function NosotrosPage() {
 
       <PageHero eyebrow="Nosotros" title="Quiénes Somos" subtitle="Diseño y construcción de jardines desde Ponce." />
 
-      <SplitSection rounded image="/img/photos/founder-portrait.jpg" imageAlt="Fundador de AGAVE Landscaping PR en un patio recién instalado con agaves y suculentas">
+      <SplitSection eager rounded image="/img/photos/founder-portrait.jpg" imageAlt="Fundador de AGAVE Landscaping PR en un patio recién instalado con agaves y suculentas">
         <p className="text-[clamp(21px,2.2vw,27px)] leading-[1.45] text-ink">
           AGAVE Landscaping PR diseña y construye jardines en Ponce y en todo
           Puerto Rico.

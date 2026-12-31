@@ -37,7 +37,7 @@ export function CrewReel({
     <section className="overflow-hidden bg-ink py-[56px] max-md:py-10">
       <div className="mx-auto flex max-w-[1320px] items-end justify-between gap-8 px-8 max-md:px-[22px]">
         <Reveal direction="up">
-          <p className="mb-3.5 text-[13px] font-bold uppercase tracking-[0.28em] text-sage">
+          <p className="mb-3.5 text-[13px] font-bold uppercase tracking-[0.28em] text-tan">
             {eyebrow}
           </p>
           <h2 className="max-w-[640px] font-display text-[clamp(24px,3vw,38px)] font-medium uppercase leading-[1.25] text-white">
@@ -65,6 +65,9 @@ export function CrewReel({
 
       <div
         ref={rowRef}
+        tabIndex={0}
+        role="region"
+        aria-label="Videos"
         className="mt-12 flex snap-x snap-mandatory gap-5 overflow-x-auto scroll-smooth pb-10 pl-[max(22px,calc((100vw-1320px)/2+32px))] pr-8 [scrollbar-width:none] md:pl-[max(32px,calc((100vw-1320px)/2+32px))] [&::-webkit-scrollbar]:hidden"
       >
         {clips.map((clip, index) => (
@@ -83,7 +86,7 @@ export function CrewReel({
         ))}
       </div>
 
-      <p className="px-[22px] text-[12px] font-bold uppercase tracking-[0.24em] text-white/45 md:hidden">
+      <p className="px-[22px] text-[12px] font-bold uppercase tracking-[0.24em] text-white/75 md:hidden">
         {swipeHint}
       </p>
     </section>

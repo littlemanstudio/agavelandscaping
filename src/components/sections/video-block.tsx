@@ -1,4 +1,5 @@
 import { Reveal } from "@/components/motion/reveal";
+import { InViewVideo } from "@/components/ui/in-view-video";
 import { cn } from "@/lib/utils";
 
 export function VideoBlock({
@@ -17,17 +18,7 @@ export function VideoBlock({
   return (
     <Reveal direction="up" className={revealClassName}>
       <figure className={cn("relative overflow-hidden bg-ink", aspect)}>
-        <video
-          className="absolute inset-0 size-full object-cover"
-          autoPlay
-          muted
-          loop
-          playsInline
-          preload="metadata"
-          poster={poster}
-        >
-          <source src={src} type="video/mp4" />
-        </video>
+        <InViewVideo src={src} poster={poster} />
         {caption && (
           <figcaption className="absolute inset-x-0 bottom-0 bg-gradient-to-t from-black/70 to-transparent p-4 text-sm text-white">
             {caption}

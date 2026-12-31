@@ -15,7 +15,6 @@ const socialLinks = [
 
 const copy = {
   es: {
-    homeLabel: "AGAVE Landscaping PR, inicio",
     tagline: "Landscaping PR · Diseño de Jardines",
     visit: "Visítanos",
     follow: "Síguenos",
@@ -28,7 +27,6 @@ const copy = {
     privacidadHref: "/privacidad",
   },
   en: {
-    homeLabel: "AGAVE Landscaping PR, home",
     tagline: "Landscaping PR · Garden Design",
     visit: "Visit Us",
     follow: "Follow Us",
@@ -53,7 +51,6 @@ export function Footer() {
         <div>
           <Link
             href={t.home}
-            aria-label={t.homeLabel}
             className="inline-flex items-center gap-3.5"
           >
             <Image
@@ -120,6 +117,15 @@ export function Footer() {
           </Link>
         </span>
         <span>{t.credit}</span>
+        <p className="w-full">
+          {locale === "en"
+            ? "If any part of this site does not work with your screen reader, keyboard or larger text, call "
+            : "Si algo de este sitio no te funciona con lector de pantalla, teclado o letra grande, llama al "}
+          <a href={`tel:${PHONE_TEL}`} className="underline underline-offset-4">
+            {PHONE_DISPLAY}
+          </a>
+          {locale === "en" ? " and we will help you by phone." : " y te ayudamos por teléfono."}
+        </p>
       </div>
     </footer>
   );

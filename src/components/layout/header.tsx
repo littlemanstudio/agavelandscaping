@@ -100,7 +100,7 @@ export function Header() {
 
       <div
         className={cn(
-          "flex items-center gap-4 transition-colors lg:hidden",
+          "flex items-center gap-4 transition-colors max-[359px]:gap-1 lg:hidden",
           stuck ? "text-ink" : "text-white"
         )}
       >

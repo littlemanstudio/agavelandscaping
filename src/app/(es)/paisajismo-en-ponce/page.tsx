@@ -12,7 +12,7 @@ import { businessJsonLd, breadcrumbJsonLd } from "@/lib/schema";
 const URL = `${SITE_URL}/paisajismo-en-ponce`;
 
 export const metadata: Metadata = {
-  title: { absolute: "Paisajismo en Ponce, PR | Diseño de Jardines | AGAVE Landscaping PR" },
+  title: { absolute: "Paisajismo en Ponce, PR y jardines | AGAVE Landscaping PR" },
   description:
     "Jardines en Ponce: xerojardines, grama artificial, riego e iluminación para el sol del sur. Más de 20 años de experiencia. Estimado gratis.",
   alternates: {

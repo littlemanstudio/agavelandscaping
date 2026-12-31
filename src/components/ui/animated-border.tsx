@@ -19,8 +19,9 @@ export function AnimatedBorder({ className, size = 22 }: { className?: string; s
       <motion.div
         className="absolute aspect-square bg-gradient-to-r from-transparent via-sage-deep to-sage-deep"
         style={{ width: size, offsetPath: `rect(0 auto auto 0 round ${size}px)` }}
-        animate={{ offsetDistance: ["0%", "100%"] }}
-        transition={{ repeat: Infinity, duration: 5, ease: "linear" }}
+        initial={{ opacity: 0 }}
+        animate={{ offsetDistance: ["0%", "100%"], opacity: [1, 1, 0] }}
+        transition={{ duration: 4.8, ease: "linear" }}
       />
     </div>
   );

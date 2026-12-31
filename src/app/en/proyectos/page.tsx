@@ -71,7 +71,7 @@ export default function ProyectosPageEn() {
 
       <section className="py-[44px] max-md:py-9">
         <div className="mx-auto max-w-[760px] px-8 max-md:px-[22px]">
-          <Reveal direction="up"><TextCard>
+          <Reveal eager><TextCard>
             <p className="text-[clamp(21px,2.2vw,27px)] leading-[1.45] text-ink">
               The photos on this page show our own work.
             </p>
@@ -89,7 +89,7 @@ export default function ProyectosPageEn() {
       <section className="bg-ink py-[56px] text-white max-md:py-10">
         <div className="mx-auto max-w-[1320px] px-8 max-md:px-[22px]">
           <Reveal direction="fade">
-            <p className="mb-3.5 text-[13px] font-bold uppercase tracking-[0.28em] text-sage">
+            <p className="mb-3.5 text-[13px] font-bold uppercase tracking-[0.28em] text-tan">
               Featured Project
             </p>
             <h2 className="mb-4 font-display text-[clamp(28px,3.4vw,42px)] font-semibold uppercase leading-[1.1]">
